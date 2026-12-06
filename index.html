@@ -173,7 +173,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:26px}
 .pgrid .card{grid-template-columns:1fr;box-shadow:6px 6px 0 var(--ink)}
 .pgrid .card h3{font-size:clamp(1.7rem,3vw,2.4rem)}
-.pc.hide{display:none}
+.pc.hide{display:none}.pgrid:not(.all) .pc.more{display:none}.morewrap{display:flex;justify-content:center;margin-top:2rem}.morewrap.off{display:none}
 @media(min-width:900px){.pgrid .card{position:relative;top:auto}}
 
 .fio{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;border:2px solid var(--ink);border-radius:var(--r);background:var(--white);padding:clamp(1.4rem,4vw,3rem);box-shadow:8px 8px 0 var(--ink)}
@@ -233,12 +233,12 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}
 }
-@media(max-width:700px){.lp-hero>.deco{width:46px!important;right:10px!important;top:44px!important}.lp-hero .kicker{max-width:calc(100% - 62px)}.hero h1{max-width:calc(100% - 46px)}.hero .kicker{max-width:calc(100% - 52px)}.hero .d1{top:70px}}@media(min-width:701px) and (max-width:1100px){.hero h1{max-width:calc(100% - 17vw)}}</style>
+@media(max-width:700px){.lp-hero>.deco{width:46px!important;right:10px!important;top:44px!important}.lp-hero .kicker{max-width:calc(100% - 62px)}.hero h1{max-width:calc(100% - 46px)}.hero .kicker{max-width:calc(100% - 52px)}.hero .d1{top:70px}}@media(min-width:701px) and (max-width:1100px){.hero h1{max-width:calc(100% - 17vw)}}.contact .where{font-size:.95rem;font-weight:600;margin:-.4rem 0 1.2rem;opacity:.9}.tagline .tsep{width:20px;height:20px;flex:none;color:var(--pumpkin)}</style>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>
 /* identidade: nome estilizado, submarca e elementos reais */
 .brand{gap:.6rem;font-family:var(--sans);font-size:1.15rem;letter-spacing:-.01em;line-height:1;font-weight:400}
 .brand .bsub{width:24px;height:29px;color:var(--blue);flex:none}
-.bname b{font-weight:800}.bname .lt{font-weight:200;font-style:italic;font-size:1.06em}
+.blogo{display:block;width:auto;height:44px}.bmark{display:none}@media(max-width:700px){.brand .blogo{display:none}.brand .bmark{display:block;height:40px;width:auto}}.fsig .blogo{height:46px}@media(max-width:700px){.fsig .blogo{height:38px}}.bname b{font-weight:800}.bname .lt{font-weight:200;font-style:italic;font-size:1.06em}
 .fsig{display:flex;justify-content:center;align-items:center;gap:.7rem;font-size:1.6rem;margin:0 0 .9rem;font-family:var(--sans);line-height:1}
 .fsig .bsub{width:30px;height:36px;color:var(--blue)}
 .s>a,.cta2 a,.foot2 a{display:inline-flex;align-items:center;min-height:40px}
@@ -254,7 +254,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 <style>.tl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:2rem}.tl-box{border:2px solid var(--ink);border-radius:24px;padding:1.5rem;background:var(--white);box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column;gap:.7rem;color:var(--ink)}.tl-box h3{font-size:1.45rem}.tl-box p{font-weight:500;font-size:.98rem}.tl-box a.tl-go{margin-top:auto;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:4px;min-height:40px;display:inline-flex;align-items:center}.tl-box.b1{background:var(--lime)}.tl-box.b2{background:var(--lav)}.tl-box.b3{background:var(--mikado)}</style>
 <style>/*faqtap*/.faq summary{padding:.6rem 0;margin:-.6rem 0}</style><style>.tagline{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .55rem}.tagline .tg{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:.42rem 1rem;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;box-shadow:3px 3px 0 var(--ink);color:var(--ink);transition:transform .2s}.tagline .t1{background:var(--lav);transform:rotate(-2deg)}.tagline .t2{background:var(--lime);transform:rotate(1.5deg)}.tagline .t3{background:var(--mikado);transform:rotate(-1deg)}.tagline .tg:hover{transform:rotate(0) translateY(-2px)}.tagline .cm{font-family:var(--serif);font-style:italic;font-weight:900;font-size:1.7rem;line-height:1;margin-left:-.35rem;color:var(--ink)}.tagline .amp{font-family:var(--serif);font-style:italic;font-weight:900;font-size:2.1rem;line-height:1;color:var(--blue)}@media(prefers-reduced-motion:reduce){.tagline .tg{transition:none}}@media(max-width:700px){.hero .d1{display:none}}</style>
 <style>.num{display:flex;flex-direction:column;gap:.35rem}.num em{font:700 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;font-style:normal;border:1.5px solid var(--ink);border-radius:999px;padding:.2rem .6rem;align-self:flex-start;background:rgba(255,255,255,.55)}.num b{font:900 clamp(2.4rem,4.4vw,3.4rem)/.95 var(--serif);white-space:nowrap}.num b small{display:block;font:700 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:.45rem;white-space:normal}.num span{font-size:.88rem}
-.facts{gap:1rem}.facts .fact{flex:1 1 250px;max-width:340px;border-radius:22px;padding:1rem 1.2rem;box-shadow:5px 5px 0 var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;line-height:1.4;transition:transform .18s,box-shadow .18s}.facts .fact b{margin-bottom:.35rem}.facts .f1{background:var(--lime)}.facts .f2{background:var(--lav)}.facts .f3{background:var(--mikado)}.facts a.fact:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}.facts .go{display:inline-block;margin-top:.5rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}@media(prefers-reduced-motion:reduce){.facts .fact{transition:none}}</style><style>.svc .grp{grid-column:1/-1;display:flex;align-items:center;gap:1rem;margin:1.4rem 0 .2rem;font:700 .8rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}.svc .grp:first-child{margin-top:0}.svc .grp::after{content:"";flex:1;border-top:2px solid rgba(229,229,220,.35)}.svc .grp span{white-space:nowrap}@media(max-width:700px){.sticker{display:none}}</style>
+.facts .fact .go{display:block;margin-top:.6rem}.facts{gap:1rem}.facts .fact{flex:1 1 250px;max-width:340px;border-radius:22px;padding:1rem 1.2rem;box-shadow:5px 5px 0 var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;line-height:1.4;transition:transform .18s,box-shadow .18s}.facts .fact b{margin-bottom:.35rem}.facts .f1{background:var(--lime)}.facts .f2{background:var(--lav)}.facts .f3{background:var(--mikado)}.facts a.fact:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}.facts .go{display:inline-block;margin-top:.5rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}@media(prefers-reduced-motion:reduce){.facts .fact{transition:none}}</style><style>.svc .grp{grid-column:1/-1;display:flex;align-items:center;gap:1rem;margin:1.4rem 0 .2rem;font:700 .8rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}.svc .grp:first-child{margin-top:0}.svc .grp::after{content:"";flex:1;border-top:2px solid rgba(229,229,220,.35)}.svc .grp span{white-space:nowrap}@media(max-width:700px){.sticker{display:none}}</style>
 </head>
 <body>
 
@@ -269,7 +269,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#topo" aria-label="Adélia Modesto, início"><svg class="bsub" aria-hidden="true"><use href="#sub"/></svg><span class="bname"><b>Adélia</b> <span class="lt">Modesto</span></span></a>
+    <a class="brand" href="#topo" aria-label="Adélia Modesto, início"><img class="blogo" src="assets/logo-adelia-modesto-contraste.png" width="217" height="38" alt="Adélia Modesto"><img class="bmark" src="assets/submarca-azul.png" width="38" height="46" alt="" aria-hidden="true"></a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
     <nav class="links" id="links" aria-label="Principal">
       <a href="#quem">Quem sou</a>
@@ -288,22 +288,13 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 <!-- HERO -->
 <div class="hero">
   <svg class="deco d1" style="color:var(--pumpkin)" aria-hidden="true"><use href="#ast"/></svg>
-    <svg class="deco d3" style="color:var(--lav)" viewBox="0 0 100 100" aria-hidden="true"><use href="#spiral"/></svg>
-  <svg class="deco d4" style="color:var(--lav)" aria-hidden="true"><use href="#blob"/></svg>
-  <div class="sticker" aria-hidden="true">sistemas<br>+ pessoas<br>+ processos</div>
   <div class="wrap">
-    <div class="tagline rv" aria-label="Causa raiz, performance e melhoria contínua"><span class="tg t1">Causa raiz</span><i class="cm" aria-hidden="true">,</i><span class="tg t2">performance</span><b class="amp" aria-hidden="true">&amp;</b><span class="tg t3">Melhoria contínua</span></div>
+    <div class="tagline rv" aria-label="Causa raiz, performance e melhoria contínua"><span class="tg t1">Causa raiz</span><svg class="tsep" aria-hidden="true"><use href="#star"/></svg><span class="tg t2">performance</span><svg class="tsep" aria-hidden="true"><use href="#star"/></svg><span class="tg t3">Melhoria contínua</span></div>
     <h1 class="rv">Processos que viram <span class="hl">sistemas</span> <span class="hl2">que funcionam.</span></h1>
-    <p class="lead rv">Sou analista sênior, com mais de 14 anos de experiência em compras, suprimentos, contratos e rotina fiscal. Desde 2021 levo essa base para a operação digital. Atuo em marketplace e e-commerce, SAP e ERP, IA e automação, dados e processos, para empresas de todo o Brasil.<svg class="deco d2" style="color:var(--blue)" aria-hidden="true"><use href="#star"/></svg></p>
-    <div class="actions rv">
-      <a class="btn" href="#servicos">Ver serviços <span aria-hidden="true">↓</span></a>
-      <a class="btn ghost" href="#portfolio">Ver portfólio</a>
-      <a class="btn alt" href="https://wa.me/5521991833636?text=Oi%2C%20Ad%C3%A9lia%2C%20vim%20pelo%20seu%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
-    </div>
-    <div class="facts rv">
-      <a class="fact f1" href="#ferramentas"><b>Ferramentas grátis</b>Calculadora de margem, diagnóstico da operação e conferência de cadastro, direto no navegador.<span class="go">Testar agora →</span></a>
+    <p class="lead rv">Organizo a operação digital da sua empresa: lojas, marketplaces, ERP, fiscal e rotinas, com processo claro, dados confiáveis e automação onde faz sentido.</p><div class="facts rv">
+      <a class="fact f1" href="#ferramentas"><b>Ferramentas grátis</b>Calculadora de margem e conferência de cadastro, direto no navegador, sem custo e sem cadastro.<span class="go">Testar agora →</span></a>
       <a class="fact f2" href="automacao-ia/index.html"><b>Apps e agentes com IA</b>Automações, agentes de atendimento e aplicativos sob medida, com regras claras e revisão minha.<span class="go">Ver como funciona →</span></a>
-      <div class="fact f3"><b>Combinado antes de começar</b>Escopo, prazo e valor definidos, entrega documentada. Remoto no Brasil todo e híbrido no Rio.</div>
+      <a class="fact f3" href="ferramentas/diagnostico-marketplace/index.html"><b>Descubra onde está o gargalo</b>Diagnóstico gratuito que aponta falhas em anúncios, cadastro e margem da sua operação, em poucos minutos.<span class="go">Fazer o diagnóstico →</span></a>
     </div>
   </div>
 </div>
@@ -322,8 +313,9 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
       <div>
         <span class="kicker">O que junta tudo</span>
         <h2>Processos, sistemas e <em>pessoas</em>, em melhoria contínua</h2>
-        <p>Em toda frente o método é o mesmo: entender como o trabalho realmente acontece, ajustar o sistema ao processo e cuidar de quem opera no dia a dia. Causa raiz, performance e continuidade dos processos guiam cada projeto. A automação e a IA entram onde fazem sentido, e nunca no lugar do entendimento.</p>
+        <p>Em toda frente o método é o mesmo: entender como o trabalho realmente acontece, ajustar o sistema ao processo e cuidar de quem opera. Automação e IA entram onde fazem sentido.</p>
         <div class="loop"><span class="chip">Mapear</span><span class="chip">Achar a causa raiz</span><span class="chip">Implementar</span><span class="chip">Medir a performance</span><span class="chip">Garantir a continuidade</span><span class="chip">Automatizar com IA</span></div>
+        <p style="margin-top:1.4rem"><a class="btn alt" href="#contato">Conversar sobre o seu processo →</a></p>
       </div>
       <div class="pil">
         <div><b>Processos</b><span>Mapear antes de mexer e achar a causa raiz do problema, com cada etapa com dono, regra e prazo.</span></div>
@@ -378,20 +370,17 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
     </div>
     <div class="svc">
 <h3 class="grp rv"><span>Marketplace e e-commerce</span></h3>
-<div class="s rv"><div class="n">01</div><span class="ar a1">Marketplace</span><h3>Diagnóstico de anúncios e conta</h3><p>Revisão de títulos, fotos, descrição, atributos, preço e reputação no Mercado Livre, Shopee, Amazon ou TikTok Shop, com lista de melhorias por prioridade.</p><span class="tag2">Prazo típico: 2 a 3 dias</span><div class="cta2"><a href="anuncios/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">02</div><span class="ar a1">Marketplace</span><h3>Cadastro e otimização</h3><p>Cadastro de produtos com SKU, atributos e ficha técnica, e ajustes para melhorar visibilidade e conversão.</p><span class="tag2">Prazo conforme o número de itens</span><div class="cta2"><a href="cadastro/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">03</div><span class="ar a1">Marketplace</span><h3>Margem, precificação e ads</h3><p>Preço mínimo e preço-alvo por canal, considerando taxas, frete e custo. Campanhas de Mercado Ads e Shopee Ads com orçamento combinado e relatório simples.</p><div class="cta2"><a href="margem-ads/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">04</div><span class="ar a2">E-commerce e ERP</span><h3>Lojas virtuais, ERP e integrações</h3><p>Configuração de lojas (Shopify, Nuvemshop) e de ERPs e hubs (Bling, Tiny, Magis5): cadastro, estoque, pedidos, NF-e e integração com marketplaces. Inclui implantação do Bling do zero e migração entre plataformas.</p><div class="cta2"><a href="lojas-erp/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">01</div><span class="ar a1">Marketplace</span><h3>Diagnóstico e cadastro de anúncios</h3><p>Revisão de títulos, fotos, atributos, preço e reputação, mais cadastro de produtos com SKU e ficha técnica, em Mercado Livre, Shopee, Amazon e TikTok Shop.</p><div class="cta2"><a href="anuncios/index.html">Diagnóstico →</a><a href="cadastro/index.html">Cadastro →</a></div></div>
+<div class="s rv"><div class="n">02</div><span class="ar a1">Marketplace</span><h3>Margem e precificação</h3><p>Preço mínimo e preço-alvo por canal, considerando taxas, frete e custo, com planilha simples para você acompanhar a margem de cada produto.</p><div class="cta2"><a href="margem-ads/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">03</div><span class="ar a2">E-commerce e ERP</span><h3>Lojas virtuais, ERP e integrações</h3><p>Shopify, Nuvemshop, Bling, Tiny e Magis5: cadastro, estoque, pedidos, NF-e e integração com marketplaces, incluindo implantação do Bling do zero.</p><div class="cta2"><a href="lojas-erp/index.html">Saiba mais →</a></div></div>
 <h3 class="grp rv"><span>ERP, fiscal e processos</span></h3>
-<div class="s rv"><div class="n">05</div><span class="ar a5">Fiscal e faturamento</span><h3>Fiscal e faturamento</h3><p>Cadastro fiscal de produtos (NCM, CEST, origem, unidade), regularização de dados fiscais em lote nos marketplaces, emissão e conferência de NF-e e NFS-e, e rotina fiscal no Bling, no Magis5 e no ERP. Mais de dez anos de rotina fiscal e tributária.</p><div class="cta2"><a href="fiscal/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">06</div><span class="ar a2">SAP e ERP</span><h3>Consultoria funcional em ERP e SAP</h3><p>Levantamento de requisitos, cadastros, fluxo de compras e materiais, integração com loja e marketplaces e revisão de causa raiz e performance dos processos. Base de mais de nove anos como usuária de SAP MM e PM, com Business One e SQL Server em formação. Parte técnica (ABAP e Basis) com especialistas.</p><div class="cta2"><a href="sap-erp/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">07</div><span class="ar a5">Rotinas e backoffice</span><h3>Rotinas administrativas, compras e backoffice</h3><p>Rotina comercial e administrativa no ERP: propostas comerciais e pedidos de venda, NF-e e NFS-e, boletos e envio ao cliente, cotação com fornecedores, compras, contratos e organização da documentação.</p><div class="cta2"><a href="rotinas-backoffice/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">08</div><span class="ar a5">Processos</span><h3>Processos, melhoria contínua e auditoria</h3><p>Mapeamento do processo atual, análise de causa raiz, levantamento de requisitos, indicadores de performance, auditoria de cadastro e de integração entre sistemas, e rotina de melhoria contínua para garantir a continuidade: cada mudança registrada com antes, depois, motivo e como reverter.</p><div class="cta2"><a href="processos-auditoria/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">09</div><span class="ar a5">Licitações e contratos</span><h3>Licitações, contratos e regularização de CNPJ</h3><p>Acompanhamento de licitações e contratos (SICAF, propostas, certames e acompanhamento contratual) e regularização cadastral e fiscal de CNPJ, com o acesso que o cliente tiver.</p><div class="cta2"><a href="licitacoes-contratos/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">04</div><span class="ar a5">Fiscal e backoffice</span><h3>Fiscal, rotinas e backoffice</h3><p>Cadastro fiscal (NCM, CEST), NF-e e NFS-e, propostas, pedidos de venda, boletos, cotações e compras, com mais de dez anos de rotina fiscal e tributária.</p><div class="cta2"><a href="fiscal/index.html">Fiscal →</a><a href="rotinas-backoffice/index.html">Rotinas →</a></div></div>
+<div class="s rv"><div class="n">05</div><span class="ar a2">SAP e ERP</span><h3>Consultoria em ERP e SAP</h3><p>Requisitos, cadastros, compras e materiais, integração com loja e marketplaces e revisão de causa raiz e performance, com mais de nove anos como usuária de SAP MM e PM.</p><div class="cta2"><a href="sap-erp/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">06</div><span class="ar a5">Processos e contratos</span><h3>Processos, auditoria, licitações e contratos</h3><p>Mapeamento do processo, causa raiz, auditoria de cadastro e integração, melhoria contínua e acompanhamento de licitações, contratos e regularização de CNPJ.</p><div class="cta2"><a href="processos-auditoria/index.html">Processos →</a><a href="licitacoes-contratos/index.html">Contratos →</a></div></div>
 <h3 class="grp rv"><span>Dados, IA e automação</span></h3>
-<div class="s rv"><div class="n">10</div><span class="ar a3">IA e automação</span><h3>Automações com IA, apps e integrações</h3><p>Integração de ERP e loja com marketplaces para pedidos, estoque e nota fiscal, planilhas que se atualizam sozinhas, fluxos no n8n, agentes de IA para atendimento e pós-venda, e ferramentas sob medida, como calculadoras e checklists interativos, feitas com apoio de IA e revisadas por mim. Antes de automatizar, eu mapeio o processo e mostro o que muda.</p><div class="cta2"><a href="automacao-ia/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">11</div><span class="ar a3">IA e automação</span><h3>Ferramentas e aplicativos sob medida</h3><p>Calculadoras, diagnósticos com nota e conferências de planilha, feitos com apoio de IA e revisados por mim. Já há três no ar, para você testar.</p><div class="cta2"><a href="#ferramentas">Testar as ferramentas →</a></div></div>
-<div class="s rv"><div class="n">12</div><span class="ar a4">Dados e BI</span><h3>Dados e dashboards</h3><p>Dashboards e indicadores em Power BI, análises com SQL e Excel avançado, para vendas, operações e supply chain.</p><div class="cta2"><a href="dados-bi/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">07</div><span class="ar a3">IA e automação</span><h3>Automações e agentes com IA</h3><p>Fluxos no n8n, agentes de atendimento e pós-venda e planilhas que se atualizam sozinhas, com regras claras e revisão minha. Antes de automatizar, eu mapeio o processo.</p><div class="cta2"><a href="automacao-ia/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">08</div><span class="ar a3">IA e automação</span><h3>Ferramentas e aplicativos sob medida</h3><p>Calculadora de margem, diagnóstico da operação e conferência de cadastro, direto no navegador, e aplicativos sob medida. Já há três no ar para você testar.</p><div class="cta2"><a href="#ferramentas">Testar as ferramentas →</a></div></div>
+<div class="s rv"><div class="n">09</div><span class="ar a4">Dados e BI</span><h3>Dados e dashboards</h3><p>Dashboards e indicadores em Power BI, análises com SQL e Excel avançado, para vendas, operações e supply chain.</p><div class="cta2"><a href="dados-bi/index.html">Saiba mais →</a></div></div>
     </div>
   </div>
 </section>
@@ -407,7 +396,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
       <p class="rv">Cada projeto diz o que é real, o que é simulado e em que etapa está. Nada aqui usa nome de cliente ou número que eu não possa comprovar.</p>
     </div>
     <div class="filters rv" role="group" aria-label="Filtrar portfólio por área"><button class="flt on" data-f="todos">Todos</button><button class="flt" data-f="mkt">Marketplace</button><button class="flt" data-f="sap">SAP e ERP</button><button class="flt" data-f="ia">IA e automação</button><button class="flt" data-f="dados">Dados e fiscal</button><button class="flt" data-f="proprio">Projetos próprios</button></div>
-    <div class="pgrid">
+    <div class="pgrid" id="pgrid">
       <article class="card c1 pc" data-a="mkt dados">
         <div>
           <span class="status">Atuação real · varejo infantil, 2021 a 2025</span>
@@ -456,7 +445,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <ul><li>Requisição, pedido, recebimento e cadastro de materiais (ME51N, ME21N, MIGO, MM01 e MM03)</li><li>Testes dos processos que operava na migração ECC para S/4HANA e adoção do Fiori</li><li>Contratos e documentação de licitações públicas e privadas</li></ul><p class="note">Experiência de usuária, sem nome de clientes.</p>
         </div>
       </article>
-      <article class="card c6 pc" data-a="sap dados">
+      <article class="more card c6 pc" data-a="sap dados">
         <div>
           <span class="status">Atuação real · freelance contínuo</span>
           <h3>Rotina comercial e fiscal de uma empresa de equipamentos de ginástica</h3>
@@ -474,7 +463,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Sem nome de cliente nem valores.</p>
         </div>
       </article>
-      <article class="card c2 pc" data-a="dados proprio">
+      <article class="more card c2 pc" data-a="dados proprio">
         <div>
           <span class="status">Projeto de portfólio · dados fictícios</span>
           <h3>Dashboard de marketplace em Power BI e SQL</h3>
@@ -486,7 +475,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <ul><li>Margem por canal, não só faturamento</li><li>Curva ABC e estoque na mesma visão</li><li>Limpeza e validação de dados antes do painel</li></ul><p class="note">Todos os dados são fictícios.</p>
         </div>
       </article>
-      <article class="card c6 pc" data-a="ia proprio">
+      <article class="more card c6 pc" data-a="ia proprio">
         <div>
           <span class="status">Uso real · rotina própria</span>
           <h3>Central de demandas com agentes de IA</h3>
@@ -498,7 +487,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <ul><li>Cada mudança registrada com antes, depois e motivo</li><li>A IA propõe e executa só o que está pré-aprovado</li><li>Resumo diário do que foi entregue</li></ul><p class="note">Resultados vêm do uso na operação, sem dados de clientes.</p>
         </div>
       </article>
-      <article class="card c4 pc" data-a="ia proprio">
+      <article class="more card c4 pc" data-a="ia proprio">
         <div>
           <span class="status">Projeto de portfólio · dados fictícios</span>
           <h3>Agente de pós-venda no WhatsApp</h3>
@@ -516,7 +505,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Loja, clientes e pedidos são fictícios. Resultados valem só para o teste.</p>
         </div>
       </article>
-      <article class="card c5 pc" data-a="sap dados proprio">
+      <article class="more card c5 pc" data-a="sap dados proprio">
         <div>
           <span class="status">Em andamento</span>
           <h3>Auditoria de cadastro e margem</h3>
@@ -532,7 +521,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           </ul>
         </div>
       </article>
-      <article class="card c1 pc" data-a="proprio">
+      <article class="more card c1 pc" data-a="proprio">
         <div>
           <span class="status">Projeto próprio · em construção · lançamento em 01/02/2027</span>
           <h3>Trilha Atípica</h3>
@@ -551,7 +540,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Perfis de profissionais entram só por cadastro próprio, com consentimento.</p>
         </div>
       </article>
-      <article class="card c2 pc" data-a="ia proprio">
+      <article class="more card c2 pc" data-a="ia proprio">
         <div>
           <span class="status">Projeto próprio · protótipo</span>
           <h3>Papo Lido</h3>
@@ -568,7 +557,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Projeto em fase de protótipo: ainda sem usuários e sem números de uso.</p>
         </div>
       </article>
-      <article class="card c3 pc" data-a="mkt dados proprio">
+      <article class="more card c3 pc" data-a="mkt dados proprio">
         <div>
           <span class="status">Projeto próprio · no ar</span>
           <h3>Ferramentas gratuitas para vendedores de marketplace</h3>
@@ -581,7 +570,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note"><a href="#ferramentas">Ver as ferramentas</a>. São apoio, e não substituem o contador.</p>
         </div>
       </article>
-      <article class="card c5 pc" data-a="ia dados proprio">
+      <article class="more card c5 pc" data-a="ia dados proprio">
         <div>
           <span class="status">Em planejamento · ainda não construído</span>
           <h3>Agente de orçamento e conferência fiscal em lote</h3>
@@ -595,6 +584,8 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
         </div>
       </article>
     </div>
+  
+    <div class="morewrap rv"><button class="btn ghost" id="vermais" type="button" aria-expanded="false">Ver todos os 13 projetos</button></div>
   </div>
 </section>
 
@@ -673,7 +664,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 </main>
 
 <footer>
-  <div class="wrap"><div class="fsig"><svg class="bsub" aria-hidden="true"><use href="#sub"/></svg><span class="bname"><b>Adélia</b> <span class="lt">Modesto</span></span></div>© <span id="y">2026</span> Adélia Modesto · adeliamodesto.com.br · Projetos com dados fictícios são identificados como tal.<div class="foot2"><a href="privacidade/index.html">Política de privacidade</a><a href="anuncios/index.html">Anúncios e conta</a><a href="sap-erp/index.html">SAP e ERP</a><a href="automacao-ia/index.html">Automação e IA</a><a href="dados-bi/index.html">Dados e BI</a><a href="fiscal/index.html">Fiscal</a></div></div>
+  <div class="wrap"><div class="fsig"><img class="blogo" src="assets/logo-adelia-modesto-contraste.png" width="217" height="38" alt="Adélia Modesto"></div>© <span id="y">2026</span> Adélia Modesto · adeliamodesto.com.br · Remoto no Brasil todo e híbrido no Rio de Janeiro · Projetos com dados fictícios são identificados como tal.<div class="foot2"><a href="privacidade/index.html">Política de privacidade</a><a href="anuncios/index.html">Anúncios e conta</a><a href="sap-erp/index.html">SAP e ERP</a><a href="automacao-ia/index.html">Automação e IA</a><a href="dados-bi/index.html">Dados e BI</a><a href="fiscal/index.html">Fiscal</a></div></div>
 </footer>
 
 <script>
@@ -684,7 +675,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
   b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
   l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
   var fl=document.querySelectorAll('.flt'),pcs=document.querySelectorAll('.pc');
-  fl.forEach(function(b){b.addEventListener('click',function(){fl.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.getAttribute('data-f');pcs.forEach(function(c){var t=(c.getAttribute('data-a')||'').split(' ');c.classList.toggle('hide',f!=='todos'&&t.indexOf(f)<0)})})});
+  fl.forEach(function(b){b.addEventListener('click',function(){fl.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.getAttribute('data-f');pcs.forEach(function(c){var t=(c.getAttribute('data-a')||'').split(' ');c.classList.toggle('hide',f!=='todos'&&t.indexOf(f)<0)});var g=document.getElementById('pgrid'),w=document.querySelector('.morewrap');if(f!=='todos'){g.classList.add('all');w.classList.add('off')}else{g.classList.remove('all');w.classList.remove('off');vm.textContent=vmT;vm.setAttribute('aria-expanded','false')}})});var vm=document.getElementById('vermais'),vmT=vm.textContent;vm.addEventListener('click',function(){var g=document.getElementById('pgrid'),o=g.classList.toggle('all');vm.textContent=o?'Mostrar só os destaques':vmT;vm.setAttribute('aria-expanded',o)});
   document.getElementById('y').textContent=new Date().getFullYear();
   var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
