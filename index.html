@@ -245,9 +245,9 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 .foot2 a{padding:0 .3rem}.s>a{display:inline-flex}details>summary{padding-block:.55rem}
 .d4{left:-3%;bottom:-56px;width:clamp(90px,10vw,150px);transform:rotate(-8deg);opacity:.95;z-index:0}
 .about>div:first-child{position:relative}
-.sig{position:absolute;right:0;top:-6px;width:96px;height:112px;pointer-events:none}
+.sig{position:absolute;right:0;top:-10px;width:50px;height:58px;pointer-events:none}
 .sig .sg1{position:absolute;inset:0;width:100%;height:100%}
-.sig .sg2{position:absolute;left:50%;top:52%;width:40px;height:48px;transform:translate(-50%,-50%)}
+.sig .sg2{position:absolute;left:50%;top:52%;width:20px;height:24px;transform:translate(-50%,-50%)}
 @media(max-width:900px){.sig,.hero .d2{display:none}}
 @media(max-width:700px){.d4,.contact .deco.cb{display:none}.fsig{font-size:1.35rem}}
 </style>
@@ -255,6 +255,20 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 <style>/*faqtap*/.faq summary{padding:.6rem 0;margin:-.6rem 0}</style><style>.tagline{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .55rem}.tagline .tg{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:.42rem 1rem;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;box-shadow:3px 3px 0 var(--ink);color:var(--ink);transition:transform .2s}.tagline .t1{background:var(--lav);transform:rotate(-2deg)}.tagline .t2{background:var(--lime);transform:rotate(1.5deg)}.tagline .t3{background:var(--mikado);transform:rotate(-1deg)}.tagline .tg:hover{transform:rotate(0) translateY(-2px)}.tagline .cm{font-family:var(--serif);font-style:italic;font-weight:900;font-size:1.7rem;line-height:1;margin-left:-.35rem;color:var(--ink)}.tagline .amp{font-family:var(--serif);font-style:italic;font-weight:900;font-size:2.1rem;line-height:1;color:var(--blue)}@media(prefers-reduced-motion:reduce){.tagline .tg{transition:none}}@media(max-width:700px){.hero .d1{display:none}}</style>
 <style>.num{display:flex;flex-direction:column;gap:.35rem}.num em{font:700 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;font-style:normal;border:1.5px solid var(--ink);border-radius:999px;padding:.2rem .6rem;align-self:flex-start;background:rgba(255,255,255,.55)}.num b{font:900 clamp(2.4rem,4.4vw,3.4rem)/.95 var(--serif);white-space:nowrap}.num b small{display:block;font:700 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:.45rem;white-space:normal}.num span{font-size:.88rem}
 .facts .fact .go{display:block;margin-top:.6rem}.facts{gap:1rem}.facts .fact{flex:1 1 250px;max-width:340px;border-radius:22px;padding:1rem 1.2rem;box-shadow:5px 5px 0 var(--ink);color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;line-height:1.4;transition:transform .18s,box-shadow .18s}.facts .fact b{margin-bottom:.35rem}.facts .f1{background:var(--lime)}.facts .f2{background:var(--lav)}.facts .f3{background:var(--mikado)}.facts a.fact:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}.facts .go{display:inline-block;margin-top:.5rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}@media(prefers-reduced-motion:reduce){.facts .fact{transition:none}}</style><style>.svc .grp{grid-column:1/-1;display:flex;align-items:center;gap:1rem;margin:1.4rem 0 .2rem;font:700 .8rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}.svc .grp:first-child{margin-top:0}.svc .grp::after{content:"";flex:1;border-top:2px solid rgba(229,229,220,.35)}.svc .grp span{white-space:nowrap}@media(max-width:700px){.sticker{display:none}}</style>
+<style>
+.s .more2,.fab{display:none}
+@media(max-width:700px){
+.nums{grid-template-columns:1fr 1fr;gap:10px}
+.num{padding:.8rem .8rem}.num b{font-size:1.7rem}.num span{font-size:.76rem;line-height:1.35}.num em{font-size:.58rem}
+.s{padding:1.15rem;gap:.55rem}.s .n{font-size:1.8rem}.s h3{font-size:1.35rem}
+.s p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.s.open p{display:block;-webkit-line-clamp:unset}
+.s .more2{display:inline-flex;align-self:flex-start;background:none;border:0;padding:.2rem 0;color:inherit;font:700 .85rem var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:36px}
+.fab{display:inline-flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;align-items:center;min-height:52px;border:2px solid var(--ink);border-radius:999px;background:var(--lime);color:var(--ink);font:800 1rem var(--sans);text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:opacity .2s,transform .2s}
+.fab.off{opacity:0;pointer-events:none;transform:translateY(20px)}
+footer{padding-bottom:84px}
+}
+</style>
 </head>
 <body>
 
@@ -272,9 +286,9 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
     <a class="brand" href="#topo" aria-label="Adélia Modesto, início"><img class="blogo" src="assets/logo-adelia-modesto-contraste.png" width="217" height="38" alt="Adélia Modesto"><img class="bmark" src="assets/submarca-azul.png" width="38" height="46" alt="" aria-hidden="true"></a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="links">Menu</button>
     <nav class="links" id="links" aria-label="Principal">
-      <a href="#quem">Quem sou</a>
       <a href="#servicos">Serviços</a>
       <a href="#portfolio">Portfólio</a>
+      <a href="#quem">Quem sou</a>
       <a href="#ferramentas">Ferramentas</a>
       <a href="#metodo">Como funciona</a>
       <a href="#perguntas">Perguntas</a>
@@ -288,75 +302,24 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 <!-- HERO -->
 <div class="hero">
   <svg class="deco d1" style="color:var(--pumpkin)" aria-hidden="true"><use href="#ast"/></svg>
+  <svg class="deco d4" style="color:var(--lav)" aria-hidden="true"><use href="#blob"/></svg>
   <div class="wrap">
     <div class="tagline rv" aria-label="Causa raiz, performance e melhoria contínua"><span class="tg t1">Causa raiz</span><svg class="tsep" aria-hidden="true"><use href="#star"/></svg><span class="tg t2">performance</span><svg class="tsep" aria-hidden="true"><use href="#star"/></svg><span class="tg t3">Melhoria contínua</span></div>
     <h1 class="rv">Processos que viram <span class="hl">sistemas</span> <span class="hl2">que funcionam.</span></h1>
     <p class="lead rv">Organizo a operação digital da sua empresa: lojas, marketplaces, ERP, fiscal e rotinas, com processo claro, dados confiáveis e automação onde faz sentido.</p><div class="facts rv">
       <a class="fact f1" href="#ferramentas"><b>Ferramentas grátis</b>Calculadora de margem e conferência de cadastro, direto no navegador, sem custo e sem cadastro.<span class="go">Testar agora →</span></a>
       <a class="fact f2" href="automacao-ia/index.html"><b>Apps e agentes com IA</b>Automações, agentes de atendimento e aplicativos sob medida, com regras claras e revisão minha.<span class="go">Ver como funciona →</span></a>
-      <a class="fact f3" href="ferramentas/diagnostico-marketplace/index.html"><b>Descubra onde está o gargalo</b>Diagnóstico gratuito que aponta falhas em anúncios, cadastro e margem da sua operação, em poucos minutos.<span class="go">Fazer o diagnóstico →</span></a>
+      <a class="fact f3" href="ferramentas/diagnostico-marketplace/index.html"><b>Avaliação gratuita da sua operação</b>Responda algumas perguntas e veja onde estão as falhas em anúncios, cadastro e margem. Sem custo e sem cadastro.<span class="go">Fazer a avaliação →</span></a>
     </div>
   </div>
 </div>
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>SAP MM e PM <svg><use href="#star"/></svg> SAP Business One <svg><use href="#star"/></svg> SQL <svg><use href="#star"/></svg> ERP <svg><use href="#star"/></svg> Bling <svg><use href="#star"/></svg> Upseller <svg><use href="#star"/></svg> Tiny <svg><use href="#star"/></svg> Magis5 <svg><use href="#star"/></svg> Letzee <svg><use href="#star"/></svg> Mercado Livre <svg><use href="#star"/></svg> Shopee <svg><use href="#star"/></svg> Amazon <svg><use href="#star"/></svg> TikTok Shop <svg><use href="#star"/></svg> Magalu <svg><use href="#star"/></svg> Shopify <svg><use href="#star"/></svg> Nuvemshop <svg><use href="#star"/></svg> Compras e suprimentos <svg><use href="#star"/></svg> Fiscal e NF-e <svg><use href="#star"/></svg> Licitações e contratos <svg><use href="#star"/></svg> Causa raiz e performance <svg><use href="#star"/></svg> Power BI <svg><use href="#star"/></svg> Excel avançado <svg><use href="#star"/></svg> Automação e IA aplicada <svg><use href="#star"/></svg></span>
-    <span>SAP MM e PM <svg><use href="#star"/></svg> SAP Business One <svg><use href="#star"/></svg> SQL <svg><use href="#star"/></svg> ERP <svg><use href="#star"/></svg> Bling <svg><use href="#star"/></svg> Upseller <svg><use href="#star"/></svg> Tiny <svg><use href="#star"/></svg> Magis5 <svg><use href="#star"/></svg> Letzee <svg><use href="#star"/></svg> Mercado Livre <svg><use href="#star"/></svg> Shopee <svg><use href="#star"/></svg> Amazon <svg><use href="#star"/></svg> TikTok Shop <svg><use href="#star"/></svg> Magalu <svg><use href="#star"/></svg> Shopify <svg><use href="#star"/></svg> Nuvemshop <svg><use href="#star"/></svg> Compras e suprimentos <svg><use href="#star"/></svg> Fiscal e NF-e <svg><use href="#star"/></svg> Licitações e contratos <svg><use href="#star"/></svg> Causa raiz e performance <svg><use href="#star"/></svg> Power BI <svg><use href="#star"/></svg> Excel avançado <svg><use href="#star"/></svg> Automação e IA aplicada <svg><use href="#star"/></svg></span>
+    <span>SAP Business One <svg><use href="#star"/></svg> SQL Server <svg><use href="#star"/></svg> SQL <svg><use href="#star"/></svg> ERP <svg><use href="#star"/></svg> Bling <svg><use href="#star"/></svg> Upseller <svg><use href="#star"/></svg> Tiny <svg><use href="#star"/></svg> Magis5 <svg><use href="#star"/></svg> Letzee <svg><use href="#star"/></svg> Mercado Livre <svg><use href="#star"/></svg> Shopee <svg><use href="#star"/></svg> Amazon <svg><use href="#star"/></svg> TikTok Shop <svg><use href="#star"/></svg> Magalu <svg><use href="#star"/></svg> Shopify <svg><use href="#star"/></svg> Nuvemshop <svg><use href="#star"/></svg> Compras e suprimentos <svg><use href="#star"/></svg> Fiscal e NF-e <svg><use href="#star"/></svg> Licitações e contratos <svg><use href="#star"/></svg> Causa raiz e performance <svg><use href="#star"/></svg> Power BI <svg><use href="#star"/></svg> Excel avançado <svg><use href="#star"/></svg> Automação e IA aplicada <svg><use href="#star"/></svg></span>
+    <span>SAP Business One <svg><use href="#star"/></svg> SQL Server <svg><use href="#star"/></svg> SQL <svg><use href="#star"/></svg> ERP <svg><use href="#star"/></svg> Bling <svg><use href="#star"/></svg> Upseller <svg><use href="#star"/></svg> Tiny <svg><use href="#star"/></svg> Magis5 <svg><use href="#star"/></svg> Letzee <svg><use href="#star"/></svg> Mercado Livre <svg><use href="#star"/></svg> Shopee <svg><use href="#star"/></svg> Amazon <svg><use href="#star"/></svg> TikTok Shop <svg><use href="#star"/></svg> Magalu <svg><use href="#star"/></svg> Shopify <svg><use href="#star"/></svg> Nuvemshop <svg><use href="#star"/></svg> Compras e suprimentos <svg><use href="#star"/></svg> Fiscal e NF-e <svg><use href="#star"/></svg> Licitações e contratos <svg><use href="#star"/></svg> Causa raiz e performance <svg><use href="#star"/></svg> Power BI <svg><use href="#star"/></svg> Excel avançado <svg><use href="#star"/></svg> Automação e IA aplicada <svg><use href="#star"/></svg></span>
   </div>
 </div>
-
-<!-- FIO CONDUTOR -->
-<section id="fio" style="padding:30px 0 10px">
-  <div class="wrap">
-    <div class="fio rv">
-      <div>
-        <span class="kicker">O que junta tudo</span>
-        <h2>Processos, sistemas e <em>pessoas</em>, em melhoria contínua</h2>
-        <p>Em toda frente o método é o mesmo: entender como o trabalho realmente acontece, ajustar o sistema ao processo e cuidar de quem opera. Automação e IA entram onde fazem sentido.</p>
-        <div class="loop"><span class="chip">Mapear</span><span class="chip">Achar a causa raiz</span><span class="chip">Implementar</span><span class="chip">Medir a performance</span><span class="chip">Garantir a continuidade</span><span class="chip">Automatizar com IA</span></div>
-        <p style="margin-top:1.4rem"><a class="btn alt" href="#contato">Conversar sobre o seu processo →</a></p>
-      </div>
-      <div class="pil">
-        <div><b>Processos</b><span>Mapear antes de mexer e achar a causa raiz do problema, com cada etapa com dono, regra e prazo.</span></div>
-        <div><b>Sistemas</b><span>ERP, lojas, marketplaces e dados trabalhando juntos, com performance e sem retrabalho.</span></div>
-        <div><b>Pessoas</b><span>Quem opera precisa entender, aprovar e conseguir manter o que foi feito, para o processo continuar rodando.</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="numeros" style="padding:10px 0 20px"><div class="wrap"><div class="nums"><div class="num rv"><em>Trajetória</em><b>14+<small>anos</small></b><span>em suprimentos, supply chain e compras, rotina fiscal e tributária e contratos</span></div><div class="num rv"><em>Varejo infantil</em><b>6<small>marketplaces</small></b><span>conectados ao ERP a partir do zero, em um varejo que era só físico</span></div><div class="num rv"><em>Varejo infantil</em><b>+56%<small>faturamento</small></b><span>de crescimento mensal depois que a operação foi levada ao digital</span></div><div class="num rv"><em>Operação atual</em><b>3,8 mil<small>pedidos/mês</small></b><span>em média, entre marketplaces e loja própria</span></div><div class="num rv"><em>Operação atual</em><b>650<small>NF-e/mês</small></b><span>em média, emitidas no Bling</span></div></div><p class="numnote">Números dos cases do portfólio, mais abaixo. Dados de clientes atuais são publicados sem valores em reais nem nomes.</p></div></section>
-
-<!-- QUEM SOU -->
-<section id="quem" style="padding-top:50px">
-  <div class="wrap">
-    <div class="about">
-      <div>
-        <div class="sig" aria-hidden="true"><svg class="sg1" style="color:var(--lav)"><use href="#blob"/></svg><svg class="sg2" style="color:var(--blue)"><use href="#sub"/></svg></div>
-        <span class="kicker rv">Quem sou</span>
-        <h2 class="rv" style="margin:1rem 0 1.4rem">Uma analista que <em>entende o processo</em> e o sistema</h2>
-        <p class="rv">Sou Adélia, analista sênior de marketplace e e-commerce. Trabalho há mais de 14 anos com compras, suprimentos, contratos e rotina fiscal, e usei SAP MM e PM na prática por mais de nove. Desde 2021 levo essa visão de processo para lojas virtuais, marketplaces, integrações e automação com IA.</p>
-        <p class="rv">Estudo Sistemas de Informação na FIAP e Administração Pública na UVA, e estou me especializando em SAP Business One, SQL Server, Power BI, Python e automação com IA.</p>
-      </div>
-      <div class="tl rv">
-        <div><b>Hoje</b><span>Analista Sênior de Marketplace e E-commerce, com consultoria em ERP, fiscal e propostas comerciais</span></div>
-        <div><b>2021 a 2025</b><span>Operação digital e de marketplace de uma loja física de varejo infantil, com anúncios na Shopee, Mercado Livre e Meta</span></div>
-        <div><b>2011 a 2020</b><span>Suprimentos, compras e cotações com fabricantes, assistência técnica, contratos e licitações, com SAP MM e PM, em uma empresa de equipamentos de ginástica</span></div>
-        <div><b>Formação</b><span>Sistemas de Informação (FIAP) e Administração Pública (UVA)</span></div>
-      </div>
-    </div>
-    <h3 class="areas-title rv">Áreas em que atuo</h3>
-    <div class="areas">
-<div class="area a1 rv"><h3>Marketplace e e-commerce</h3><p>Anúncios, catálogo, margem, ads e lojas virtuais em Mercado Livre, Shopee, Amazon, TikTok Shop, Shopify e Nuvemshop.</p></div>
-<div class="area a2 rv"><h3>SAP e ERP</h3><p>SAP Business One e SQL Server em formação, sobre mais de nove anos como usuária de SAP MM e PM. ERPs e hubs como Bling, Tiny e Magis5, com implantação, cadastro e integração.</p></div>
-<div class="area a3 rv"><h3>IA, automação e integrações</h3><p>Fluxos no n8n, integração de ERP e loja com marketplaces, planilhas que se atualizam e agentes de IA para atendimento.</p></div>
-<div class="area a4 rv"><h3>Dados e BI</h3><p>Dashboards e indicadores em Power BI, análises em SQL e Excel avançado, para vendas, operações e supply chain.</p></div>
-<div class="area a5 rv"><h3>Fiscal, compras e processos</h3><p>NF-e e NFS-e, propostas comerciais, cotações e boletos, mais mapeamento e melhoria de processos.</p></div>
-<div class="area a6 rv"><h3>Projetos funcionais e inclusão</h3><p>Produtos e serviços digitais desenhados a partir de necessidades reais de pessoas, incluindo projetos para famílias atípicas, como a Trilha Atípica.</p></div>
-    </div>
-  </div>
-</section>
 
 <!-- SERVICOS -->
 <section id="servicos" class="dark">
@@ -375,11 +338,11 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 <div class="s rv"><div class="n">03</div><span class="ar a2">E-commerce e ERP</span><h3>Lojas virtuais, ERP e integrações</h3><p>Shopify, Nuvemshop, Bling, Tiny e Magis5: cadastro, estoque, pedidos, NF-e e integração com marketplaces, incluindo implantação do Bling do zero.</p><div class="cta2"><a href="lojas-erp/index.html">Saiba mais →</a></div></div>
 <h3 class="grp rv"><span>ERP, fiscal e processos</span></h3>
 <div class="s rv"><div class="n">04</div><span class="ar a5">Fiscal e backoffice</span><h3>Fiscal, rotinas e backoffice</h3><p>Cadastro fiscal (NCM, CEST), NF-e e NFS-e, propostas, pedidos de venda, boletos, cotações e compras, com mais de dez anos de rotina fiscal e tributária.</p><div class="cta2"><a href="fiscal/index.html">Fiscal →</a><a href="rotinas-backoffice/index.html">Rotinas →</a></div></div>
-<div class="s rv"><div class="n">05</div><span class="ar a2">SAP e ERP</span><h3>Consultoria em ERP e SAP</h3><p>Requisitos, cadastros, compras e materiais, integração com loja e marketplaces e revisão de causa raiz e performance, com mais de nove anos como usuária de SAP MM e PM.</p><div class="cta2"><a href="sap-erp/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">05</div><span class="ar a2">SAP e ERP</span><h3>Consultoria em ERP e SAP</h3><p>Requisitos, cadastros, compras e materiais, integração com loja e marketplaces e revisão de causa raiz e performance, com foco em SAP Business One e SQL Server e mais de nove anos de vivência em SAP.</p><div class="cta2"><a href="sap-erp/index.html">Saiba mais →</a></div></div>
 <div class="s rv"><div class="n">06</div><span class="ar a5">Processos e contratos</span><h3>Processos, auditoria, licitações e contratos</h3><p>Mapeamento do processo, causa raiz, auditoria de cadastro e integração, melhoria contínua e acompanhamento de licitações, contratos e regularização de CNPJ.</p><div class="cta2"><a href="processos-auditoria/index.html">Processos →</a><a href="licitacoes-contratos/index.html">Contratos →</a></div></div>
 <h3 class="grp rv"><span>Dados, IA e automação</span></h3>
-<div class="s rv"><div class="n">07</div><span class="ar a3">IA e automação</span><h3>Automações e agentes com IA</h3><p>Fluxos no n8n, agentes de atendimento e pós-venda e planilhas que se atualizam sozinhas, com regras claras e revisão minha. Antes de automatizar, eu mapeio o processo.</p><div class="cta2"><a href="automacao-ia/index.html">Saiba mais →</a></div></div>
-<div class="s rv"><div class="n">08</div><span class="ar a3">IA e automação</span><h3>Ferramentas e aplicativos sob medida</h3><p>Calculadora de margem, diagnóstico da operação e conferência de cadastro, direto no navegador, e aplicativos sob medida. Já há três no ar para você testar.</p><div class="cta2"><a href="#ferramentas">Testar as ferramentas →</a></div></div>
+<div class="s rv"><div class="n">07</div><span class="ar a3">IA e automação</span><h3>Automação de tarefas, processos e agentes com IA</h3><p>Automação de tarefas e processos repetitivos com IA: fluxos no n8n, planilhas que se atualizam sozinhas e agentes de atendimento e pós-venda, com regras claras e revisão minha. Antes de automatizar, eu mapeio o processo.</p><div class="cta2"><a href="automacao-ia/index.html">Saiba mais →</a></div></div>
+<div class="s rv"><div class="n">08</div><span class="ar a3">IA e automação</span><h3>Apps com IA, ferramentas e materiais interativos</h3><p>Criação de apps com IA sob medida, calculadoras e materiais interativos, como workbooks e checklists que se preenchem na tela. Já há três ferramentas no ar para você testar.</p><div class="cta2"><a href="#ferramentas">Testar as ferramentas →</a></div></div>
 <div class="s rv"><div class="n">09</div><span class="ar a4">Dados e BI</span><h3>Dados e dashboards</h3><p>Dashboards e indicadores em Power BI, análises com SQL e Excel avançado, para vendas, operações e supply chain.</p><div class="cta2"><a href="dados-bi/index.html">Saiba mais →</a></div></div>
     </div>
   </div>
@@ -409,19 +372,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <ul><li>Cerca de 2.000 pedidos por mês somando marketplaces e loja própria</li><li>1.200 SKUs com variações e no mínimo 5 fotos por anúncio</li><li>ROAS de 4x a 6x e conversão de 4% a 6% nos marketplaces</li><li>Margem de 15% a 25% e curva A com cerca de 70% do faturamento</li><li>Logística FBA e Full, precificação por canal e anúncios pagos</li></ul><p class="note">Cliente anônimo.</p>
         </div>
       </article>
-      <article class="card c3 pc" data-a="mkt dados">
-        <div>
-          <span class="status">Atuação real · contrato atual · cliente anônimo</span>
-          <h3>Operação de duas contas no Mercado Livre e e-commerce do zero</h3>
-          <p>Cuido da operação digital de uma distribuidora de ferramentas e ferragens: precificação por anúncio, Ads pela margem, estoque e Full, reputação, integração entre Bling, Magis5 e Letzee, e e-commerce próprio na Nuvemshop.</p>
-          <div class="tags"><span class="tag">Mercado Livre</span><span class="tag">Bling</span><span class="tag">Magis5</span><span class="tag">Letzee</span><span class="tag">Nuvemshop</span></div><div class="cps"><div><b>Problema</b><span>Precificação, ruptura no Full, falta de produtos novos e anúncios com prejuízo, apontados pela empresa.</span></div><div><b>Processo</b><span>Controle único de demandas e registro de cada mudança com antes, depois, motivo e como reverter.</span></div><div><b>Solução</b><span>Preço mínimo e preço-alvo por anúncio, Ads orientados pela margem real, auditoria de cadastro e rotina de produtos novos e kits.</span></div><div><b>Resultado</b><span>Margem após Ads estimada de cerca de 4% para 8% sem pausar campanhas e Full de 12 para 30 dias de cobertura no produto campeão.</span></div></div>
-        </div>
-        <div class="panel">
-          <h4>Primeiras semanas</h4>
-          <ul><li>154 demandas registradas e 51 concluídas, com prazo e evidência</li><li>ROAS objetivo recalculado pela margem real, sem pausar campanhas</li><li>Notas Flex sem NF-e corrigidas e emitidas a partir do pedido no Bling</li><li>E-commerce na Nuvemshop configurado do zero em menos de 10 dias</li><li>Agentes de IA com rotinas agendadas e resumo diário ao cliente</li></ul><p class="note">Sem nome de cliente nem valores em reais.</p>
-        </div>
-      </article>
-      <article class="card c4 pc" data-a="sap dados mkt">
+<article class="card c4 pc" data-a="sap dados mkt">
         <div>
           <span class="status">Atuação real · cliente anônimo · em andamento</span>
           <h3>Regularização de dados fiscais em lote no Mercado Livre</h3>
@@ -433,49 +384,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <ul><li>Dado fiscal errado trava anúncio e gera risco na nota</li><li>Diagnóstico da recusa do lote, não só tentativa e erro</li><li>Processo documentado e repetível</li></ul><p class="note">Resultados parciais: novos lotes seguem em andamento.</p>
         </div>
       </article>
-      <article class="card c5 pc" data-a="sap">
-        <div>
-          <span class="status">Atuação real · empresa de equipamentos de ginástica, 2011 a 2020</span>
-          <h3>SAP PM e MM e migração ECC para S/4HANA</h3>
-          <p>Usei o SAP da própria empresa por mais de nove anos, em manutenção (PM) e compras e materiais (MM): ordens de serviço de assistência técnica integradas à compra de peças, cotações com fabricantes e contratos.</p>
-          <div class="tags"><span class="tag">SAP PM</span><span class="tag">SAP MM</span><span class="tag">SAP LT</span><span class="tag">ECC</span><span class="tag">S/4HANA</span><span class="tag">Fiori</span></div><div class="cps"><div><b>Problema</b><span>Assistência técnica para redes de academias com peças e fornecedores de várias marcas.</span></div><div><b>Processo</b><span>Ordem de serviço aberta e acompanhada no PM, com requisição e pedido de compra no MM e recebimento de mercadoria.</span></div><div><b>Solução</b><span>Fluxo integrado de manutenção e compras, mantido na rotina por anos.</span></div><div><b>Resultado</b><span>Média de 180 ordens de serviço por mês e participação, como usuária, na migração para o S/4HANA.</span></div></div>
-        </div>
-        <div class="panel">
-          <h4>Na prática</h4>
-          <ul><li>Requisição, pedido, recebimento e cadastro de materiais (ME51N, ME21N, MIGO, MM01 e MM03)</li><li>Testes dos processos que operava na migração ECC para S/4HANA e adoção do Fiori</li><li>Contratos e documentação de licitações públicas e privadas</li></ul><p class="note">Experiência de usuária, sem nome de clientes.</p>
-        </div>
-      </article>
-      <article class="more card c6 pc" data-a="sap dados">
-        <div>
-          <span class="status">Atuação real · freelance contínuo</span>
-          <h3>Rotina comercial e fiscal de uma empresa de equipamentos de ginástica</h3>
-          <p>Cuido da rotina comercial e fiscal de uma empresa de manutenção e venda de equipamentos de ginástica: propostas comerciais, pedidos de venda, notas fiscais, boletos e envio ao cliente, além de cotações com fornecedores para revenda.</p>
-          <div class="tags"><span class="tag">Base ERP</span><span class="tag">Asaas</span><span class="tag">NF-e e NFS-e</span><span class="tag">Proposta comercial</span><span class="tag">Compras e cotações</span></div><div class="cps"><div><b>Problema</b><span>A venda passa por várias etapas (cotação, proposta, nota e boleto) e todas precisam sair certas e no prazo.</span></div><div><b>Processo</b><span>Cotação com o fornecedor, definição do preço de revenda e proposta montada no ERP.</span></div><div><b>Solução</b><span>Rotina contínua: proposta, pedido, NF-e, NFS-e, boleto e envio ao cliente.</span></div><div><b>Resultado</b><span>Rotina em andamento, sem divulgar nome de cliente nem valores.</span></div></div>
-        </div>
-        <div class="panel">
-          <h4>O que eu entrego</h4>
-          <ul>
-            <li>Proposta comercial montada a partir da cotação, com o preço de revenda definido</li>
-            <li>NF-e de venda emitida no ERP e NFS-e de serviço no Asaas</li>
-            <li>Boleto criado e enviado ao cliente com o link da nota e do boleto</li>
-            <li>Propostas para manutenção (inclusive por contrato), peças, reformas e pequenas fabricações</li>
-          </ul>
-          <p class="note">Sem nome de cliente nem valores.</p>
-        </div>
-      </article>
-      <article class="more card c2 pc" data-a="dados proprio">
-        <div>
-          <span class="status">Projeto de portfólio · dados fictícios</span>
-          <h3>Dashboard de marketplace em Power BI e SQL</h3>
-          <p>Painel de vendas, margem, estoque e desempenho por canal, construído para mostrar como transformar pedidos de marketplace em decisão.</p>
-          <div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Excel avançado</span></div><div class="cps"><div><b>Problema</b><span>Dados de vários canais difíceis de comparar na mesma visão.</span></div><div><b>Processo</b><span>Base de pedidos, consultas em SQL e modelo para margem por canal.</span></div><div><b>Solução</b><span>Dashboard com vendas, margem, estoque e desempenho por canal.</span></div><div><b>Resultado</b><span>Projeto demonstrativo com 3.900 pedidos fictícios, 72 SKUs e seis canais.</span></div></div>
-        </div>
-        <div class="panel">
-          <h4>O que mostra</h4>
-          <ul><li>Margem por canal, não só faturamento</li><li>Curva ABC e estoque na mesma visão</li><li>Limpeza e validação de dados antes do painel</li></ul><p class="note">Todos os dados são fictícios.</p>
-        </div>
-      </article>
-      <article class="more card c6 pc" data-a="ia proprio">
+<article class="card c6 pc" data-a="ia proprio">
         <div>
           <span class="status">Uso real · rotina própria</span>
           <h3>Central de demandas com agentes de IA</h3>
@@ -487,7 +396,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <ul><li>Cada mudança registrada com antes, depois e motivo</li><li>A IA propõe e executa só o que está pré-aprovado</li><li>Resumo diário do que foi entregue</li></ul><p class="note">Resultados vêm do uso na operação, sem dados de clientes.</p>
         </div>
       </article>
-      <article class="more card c4 pc" data-a="ia proprio">
+<article class="card c4 pc" data-a="ia proprio">
         <div>
           <span class="status">Projeto de portfólio · dados fictícios</span>
           <h3>Agente de pós-venda no WhatsApp</h3>
@@ -505,7 +414,61 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Loja, clientes e pedidos são fictícios. Resultados valem só para o teste.</p>
         </div>
       </article>
-      <article class="more card c5 pc" data-a="sap dados proprio">
+<article class="more card c3 pc" data-a="mkt dados">
+        <div>
+          <span class="status">Atuação real · contrato atual · cliente anônimo</span>
+          <h3>Operação de duas contas no Mercado Livre e e-commerce do zero</h3>
+          <p>Cuido da operação digital de uma distribuidora de ferramentas e ferragens: precificação por anúncio, Ads pela margem, estoque e Full, reputação, integração entre Bling, Magis5 e Letzee, e e-commerce próprio na Nuvemshop.</p>
+          <div class="tags"><span class="tag">Mercado Livre</span><span class="tag">Bling</span><span class="tag">Magis5</span><span class="tag">Letzee</span><span class="tag">Nuvemshop</span></div><div class="cps"><div><b>Problema</b><span>Precificação, ruptura no Full, falta de produtos novos e anúncios com prejuízo, apontados pela empresa.</span></div><div><b>Processo</b><span>Controle único de demandas e registro de cada mudança com antes, depois, motivo e como reverter.</span></div><div><b>Solução</b><span>Preço mínimo e preço-alvo por anúncio, Ads orientados pela margem real, auditoria de cadastro e rotina de produtos novos e kits.</span></div><div><b>Resultado</b><span>Margem após Ads estimada de cerca de 4% para 8% sem pausar campanhas e Full de 12 para 30 dias de cobertura no produto campeão.</span></div></div>
+        </div>
+        <div class="panel">
+          <h4>Primeiras semanas</h4>
+          <ul><li>154 demandas registradas e 51 concluídas, com prazo e evidência</li><li>ROAS objetivo recalculado pela margem real, sem pausar campanhas</li><li>Notas Flex sem NF-e corrigidas e emitidas a partir do pedido no Bling</li><li>E-commerce na Nuvemshop configurado do zero em menos de 10 dias</li><li>Agentes de IA com rotinas agendadas e resumo diário ao cliente</li></ul><p class="note">Sem nome de cliente nem valores em reais.</p>
+        </div>
+      </article>
+<article class="more card c5 pc" data-a="sap">
+        <div>
+          <span class="status">Atuação real · empresa de equipamentos de ginástica, 2011 a 2020</span>
+          <h3>SAP PM e MM e migração ECC para S/4HANA</h3>
+          <p>Usei o SAP da própria empresa por mais de nove anos, em manutenção (PM) e compras e materiais (MM): ordens de serviço de assistência técnica integradas à compra de peças, cotações com fabricantes e contratos.</p>
+          <div class="tags"><span class="tag">SAP PM</span><span class="tag">SAP MM</span><span class="tag">SAP LT</span><span class="tag">ECC</span><span class="tag">S/4HANA</span><span class="tag">Fiori</span></div><div class="cps"><div><b>Problema</b><span>Assistência técnica para redes de academias com peças e fornecedores de várias marcas.</span></div><div><b>Processo</b><span>Ordem de serviço aberta e acompanhada no PM, com requisição e pedido de compra no MM e recebimento de mercadoria.</span></div><div><b>Solução</b><span>Fluxo integrado de manutenção e compras, mantido na rotina por anos.</span></div><div><b>Resultado</b><span>Média de 180 ordens de serviço por mês e participação, como usuária, na migração para o S/4HANA.</span></div></div>
+        </div>
+        <div class="panel">
+          <h4>Na prática</h4>
+          <ul><li>Requisição, pedido, recebimento e cadastro de materiais (ME51N, ME21N, MIGO, MM01 e MM03)</li><li>Testes dos processos que operava na migração ECC para S/4HANA e adoção do Fiori</li><li>Contratos e documentação de licitações públicas e privadas</li></ul><p class="note">Experiência de usuária, sem nome de clientes.</p>
+        </div>
+      </article>
+<article class="more card c6 pc" data-a="sap dados">
+        <div>
+          <span class="status">Atuação real · freelance contínuo</span>
+          <h3>Rotina comercial e fiscal de uma empresa de equipamentos de ginástica</h3>
+          <p>Cuido da rotina comercial e fiscal de uma empresa de manutenção e venda de equipamentos de ginástica: propostas comerciais, pedidos de venda, notas fiscais, boletos e envio ao cliente, além de cotações com fornecedores para revenda.</p>
+          <div class="tags"><span class="tag">Base ERP</span><span class="tag">Asaas</span><span class="tag">NF-e e NFS-e</span><span class="tag">Proposta comercial</span><span class="tag">Compras e cotações</span></div><div class="cps"><div><b>Problema</b><span>A venda passa por várias etapas (cotação, proposta, nota e boleto) e todas precisam sair certas e no prazo.</span></div><div><b>Processo</b><span>Cotação com o fornecedor, definição do preço de revenda e proposta montada no ERP.</span></div><div><b>Solução</b><span>Rotina contínua: proposta, pedido, NF-e, NFS-e, boleto e envio ao cliente.</span></div><div><b>Resultado</b><span>Rotina em andamento, sem divulgar nome de cliente nem valores.</span></div></div>
+        </div>
+        <div class="panel">
+          <h4>O que eu entrego</h4>
+          <ul>
+            <li>Proposta comercial montada a partir da cotação, com o preço de revenda definido</li>
+            <li>NF-e de venda emitida no ERP e NFS-e de serviço no Asaas</li>
+            <li>Boleto criado e enviado ao cliente com o link da nota e do boleto</li>
+            <li>Propostas para manutenção (inclusive por contrato), peças, reformas e pequenas fabricações</li>
+          </ul>
+          <p class="note">Sem nome de cliente nem valores.</p>
+        </div>
+      </article>
+<article class="more card c2 pc" data-a="dados proprio">
+        <div>
+          <span class="status">Projeto de portfólio · dados fictícios</span>
+          <h3>Dashboard de marketplace em Power BI e SQL</h3>
+          <p>Painel de vendas, margem, estoque e desempenho por canal, construído para mostrar como transformar pedidos de marketplace em decisão.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Excel avançado</span></div><div class="cps"><div><b>Problema</b><span>Dados de vários canais difíceis de comparar na mesma visão.</span></div><div><b>Processo</b><span>Base de pedidos, consultas em SQL e modelo para margem por canal.</span></div><div><b>Solução</b><span>Dashboard com vendas, margem, estoque e desempenho por canal.</span></div><div><b>Resultado</b><span>Projeto demonstrativo com 3.900 pedidos fictícios, 72 SKUs e seis canais.</span></div></div>
+        </div>
+        <div class="panel">
+          <h4>O que mostra</h4>
+          <ul><li>Margem por canal, não só faturamento</li><li>Curva ABC e estoque na mesma visão</li><li>Limpeza e validação de dados antes do painel</li></ul><p class="note">Todos os dados são fictícios.</p>
+        </div>
+      </article>
+<article class="more card c5 pc" data-a="sap dados proprio">
         <div>
           <span class="status">Em andamento</span>
           <h3>Auditoria de cadastro e margem</h3>
@@ -521,7 +484,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           </ul>
         </div>
       </article>
-      <article class="more card c1 pc" data-a="proprio">
+<article class="more card c1 pc" data-a="proprio">
         <div>
           <span class="status">Projeto próprio · em construção · lançamento em 01/02/2027</span>
           <h3>Trilha Atípica</h3>
@@ -540,7 +503,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Perfis de profissionais entram só por cadastro próprio, com consentimento.</p>
         </div>
       </article>
-      <article class="more card c2 pc" data-a="ia proprio">
+<article class="more card c2 pc" data-a="ia proprio">
         <div>
           <span class="status">Projeto próprio · protótipo</span>
           <h3>Papo Lido</h3>
@@ -557,7 +520,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note">Projeto em fase de protótipo: ainda sem usuários e sem números de uso.</p>
         </div>
       </article>
-      <article class="more card c3 pc" data-a="mkt dados proprio">
+<article class="more card c3 pc" data-a="mkt dados proprio">
         <div>
           <span class="status">Projeto próprio · no ar</span>
           <h3>Ferramentas gratuitas para vendedores de marketplace</h3>
@@ -570,7 +533,7 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
           <p class="note"><a href="#ferramentas">Ver as ferramentas</a>. São apoio, e não substituem o contador.</p>
         </div>
       </article>
-      <article class="more card c5 pc" data-a="ia dados proprio">
+<article class="more card c5 pc" data-a="ia dados proprio">
         <div>
           <span class="status">Em planejamento · ainda não construído</span>
           <h3>Agente de orçamento e conferência fiscal em lote</h3>
@@ -589,6 +552,58 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
   </div>
 </section>
 
+
+<section id="numeros" style="padding:10px 0 20px"><div class="wrap"><div class="nums"><div class="num rv"><em>Trajetória</em><b>14+<small>anos</small></b><span>em suprimentos, supply chain e compras, rotina fiscal e tributária e contratos</span></div><div class="num rv"><em>Varejo infantil</em><b>+56%<small>faturamento</small></b><span>de crescimento mensal depois que a operação foi levada ao digital</span></div><div class="num rv"><em>Operação atual</em><b>3,8 mil<small>pedidos/mês</small></b><span>em média, entre marketplaces e loja própria</span></div><div class="num rv"><em>Operação atual</em><b>650<small>NF-e/mês</small></b><span>em média, emitidas no Bling</span></div></div><p class="numnote">Números dos cases do portfólio, mais abaixo. Dados de clientes atuais são publicados sem valores em reais nem nomes.</p></div></section>
+
+<!-- QUEM SOU -->
+<section id="quem" style="padding-top:50px">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <div class="sig" aria-hidden="true"><svg class="sg1" style="color:var(--lav)"><use href="#blob"/></svg><svg class="sg2" style="color:var(--blue)"><use href="#sub"/></svg></div>
+        <span class="kicker rv">Quem sou</span>
+        <h2 class="rv" style="margin:1rem 0 1.4rem">Uma analista que <em>entende o processo</em> e o sistema</h2>
+        <p class="rv">Sou Adélia, analista sênior de marketplace e e-commerce. Trabalho há mais de 14 anos com compras, suprimentos, contratos e rotina fiscal, e usei SAP MM e PM na prática por mais de nove. Desde 2021 levo essa visão de processo para lojas virtuais, marketplaces, integrações e automação com IA.</p>
+        <p class="rv">Estudo Sistemas de Informação na FIAP e Administração Pública na UVA, e estou me especializando em SAP Business One, SQL Server, Power BI, Python e automação com IA.</p>
+      </div>
+      <div class="tl rv">
+        <div><b>Hoje</b><span>Analista Sênior de Marketplace e E-commerce, com consultoria em ERP, fiscal e propostas comerciais</span></div>
+        <div><b>2021 a 2025</b><span>Operação digital e de marketplace de uma loja física de varejo infantil, com anúncios na Shopee, Mercado Livre e Meta</span></div>
+        <div><b>2011 a 2020</b><span>Suprimentos, compras e cotações com fabricantes, assistência técnica, contratos e licitações, com SAP MM e PM, em uma empresa de equipamentos de ginástica</span></div>
+        <div><b>Formação</b><span>Sistemas de Informação (FIAP) e Administração Pública (UVA)</span></div>
+      </div>
+    </div>
+    <h3 class="areas-title rv">Áreas em que atuo</h3>
+    <div class="areas">
+<div class="area a1 rv"><h3>Marketplace e e-commerce</h3><p>Anúncios, catálogo, margem e lojas virtuais em Mercado Livre, Shopee, Amazon, TikTok Shop, Shopify e Nuvemshop.</p></div>
+<div class="area a2 rv"><h3>SAP e ERP</h3><p>SAP Business One e SQL Server em formação, sobre mais de nove anos como usuária de SAP MM e PM. ERPs e hubs como Bling, Tiny e Magis5, com implantação, cadastro e integração.</p></div>
+<div class="area a3 rv"><h3>IA, automação e integrações</h3><p>Fluxos no n8n, integração de ERP e loja com marketplaces, planilhas que se atualizam e agentes de IA para atendimento.</p></div>
+<div class="area a4 rv"><h3>Dados e BI</h3><p>Dashboards e indicadores em Power BI, análises em SQL e Excel avançado, para vendas, operações e supply chain.</p></div>
+<div class="area a5 rv"><h3>Fiscal, compras e processos</h3><p>NF-e e NFS-e, propostas comerciais, cotações e boletos, mais mapeamento e melhoria de processos.</p></div>
+<div class="area a6 rv"><h3>Projetos funcionais e inclusão</h3><p>Produtos e serviços digitais desenhados a partir de necessidades reais de pessoas, incluindo projetos para famílias atípicas, como a Trilha Atípica.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIO CONDUTOR -->
+<section id="fio" style="padding:30px 0 10px">
+  <div class="wrap">
+    <div class="fio rv">
+      <div>
+        <span class="kicker">O que junta tudo</span>
+        <h2>Processos, sistemas e <em>pessoas</em>, em melhoria contínua</h2>
+        <p>Em toda frente o método é o mesmo: entender como o trabalho realmente acontece, ajustar o sistema ao processo e cuidar de quem opera. Automação e IA entram onde fazem sentido.</p>
+        <div class="loop"><span class="chip">Mapear</span><span class="chip">Achar a causa raiz</span><span class="chip">Implementar</span><span class="chip">Medir a performance</span><span class="chip">Garantir a continuidade</span><span class="chip">Automatizar com IA</span></div>
+        <p style="margin-top:1.4rem"><a class="btn alt" href="#contato">Conversar sobre o seu processo →</a></p>
+      </div>
+      <div class="pil">
+        <div><b>Processos</b><span>Mapear antes de mexer e achar a causa raiz do problema, com cada etapa com dono, regra e prazo.</span></div>
+        <div><b>Sistemas</b><span>ERP, lojas, marketplaces e dados trabalhando juntos, com performance e sem retrabalho.</span></div>
+        <div><b>Pessoas</b><span>Quem opera precisa entender, aprovar e conseguir manter o que foi feito, para o processo continuar rodando.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 <!-- METODO -->
 <section id="ferramentas">
   <div class="wrap">
@@ -684,5 +699,10 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 })();
 </script>
 <script src="assets/track.js" data-root=""></script>
+<a class="fab" id="fab" href="https://wa.me/5521991833636?text=Oi%2C%20Ad%C3%A9lia%2C%20vim%20pelo%20seu%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+<script>
+(function(){document.querySelectorAll('.s').forEach(function(c){var p=c.querySelector('p');if(!p)return;var b=document.createElement('button');b.type='button';b.className='more2';b.textContent='Ver mais';b.setAttribute('aria-expanded','false');b.addEventListener('click',function(){var o=c.classList.toggle('open');b.textContent=o?'Ver menos':'Ver mais';b.setAttribute('aria-expanded',o)});p.insertAdjacentElement('afterend',b)});
+var f=document.getElementById('fab'),ct=document.getElementById('contato');if(f&&ct&&'IntersectionObserver' in window){new IntersectionObserver(function(e){f.classList.toggle('off',e[0].isIntersecting)}).observe(ct)}})();
+</script>
 </body>
 </html>
