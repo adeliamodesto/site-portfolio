@@ -269,7 +269,20 @@ footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
 footer{padding-bottom:84px}
 }
 </style>
-</head>
+<style>/*provas*/
+.proofband{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,3vw,2.4rem);align-items:center;text-decoration:none;background:var(--lime);border:2px solid var(--ink);border-radius:var(--r);box-shadow:8px 8px 0 var(--ink);padding:clamp(1.3rem,3.5vw,2.6rem);margin:0 0 2.4rem;transition:transform .18s,box-shadow .18s}
+.proofband:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--ink)}
+.proofband .pbk{display:inline-block;font-weight:700;font-size:.78rem;background:var(--ink);color:var(--alabaster);border-radius:999px;padding:.3rem .8rem;margin-bottom:.9rem}
+.proofband h3{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:.8rem}
+.proofband p{font-weight:500;max-width:52ch}
+.proofband .pbn{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:1.2rem 0 1.4rem}
+.proofband .pbn li{background:var(--white);border:2px solid var(--ink);border-radius:16px;padding:.6rem .7rem;font-size:.82rem;font-weight:500;line-height:1.3}
+.proofband .pbn b{display:block;font-family:var(--serif);font-weight:900;font-size:1.15rem;line-height:1.1;margin-bottom:.2rem}
+.proofband .pbi{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.proofband .pbi img{width:100%;border:2px solid var(--ink);border-radius:14px;background:#fff}
+.proofband .pbi img:first-child{grid-column:1/-1}
+@media(max-width:900px){.proofband{grid-template-columns:minmax(0,1fr)}.proofband .pbn{grid-template-columns:minmax(0,1fr)}}
+</style></head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -358,6 +371,16 @@ footer{padding-bottom:84px}
       </div>
       <p class="rv">Cada projeto diz o que é real, o que é simulado e em que etapa está. Nada aqui usa nome de cliente ou número que eu não possa comprovar.</p>
     </div>
+<a class="proofband rv" href="cases/index.html">
+      <div class="pbt">
+        <span class="pbk">Novo · provas reais</span>
+        <h3>Gestão de marketplace <em>com a tela para provar</em></h3>
+        <p>13 cases da operação que conduzo hoje, com telas reais de novembro e dezembro de 2026 e sem nome do cliente.</p>
+        <ul class="pbn"><li><b>MercadoLíder Gold</b>em sete semanas</li><li><b>+244%</b>em vendas na Shopee no primeiro mês</li><li><b>287</b>demandas concluídas em cinco semanas</li></ul>
+        <span class="btn alt">Ver os 13 cases com telas</span>
+      </div>
+      <div class="pbi"><img src="cases/img/reputacao-tela.jpg" alt="Tela de reputação MercadoLíder Gold" loading="lazy"><img src="cases/img/shopee-crescimento.jpg" alt="Tela da Shopee com vendas +244% sobre o mês anterior" loading="lazy"><img src="cases/img/margem-antes-depois.jpg" alt="Gráfico de margem antes e depois, item a item" loading="lazy"></div>
+    </a>
     <div class="filters rv" role="group" aria-label="Filtrar portfólio por área"><button class="flt on" data-f="todos">Todos</button><button class="flt" data-f="mkt">Marketplace</button><button class="flt" data-f="sap">SAP e ERP</button><button class="flt" data-f="ia">IA e automação</button><button class="flt" data-f="dados">Dados e fiscal</button><button class="flt" data-f="proprio">Projetos próprios</button></div>
     <div class="pgrid" id="pgrid">
       <article class="card c1 pc" data-a="mkt dados">
@@ -422,8 +445,8 @@ footer{padding-bottom:84px}
           <div class="tags"><span class="tag">Mercado Livre</span><span class="tag">Bling</span><span class="tag">Magis5</span><span class="tag">Letzee</span><span class="tag">Nuvemshop</span></div><div class="cps"><div><b>Problema</b><span>Precificação, ruptura no Full, falta de produtos novos e anúncios com prejuízo, apontados pela empresa.</span></div><div><b>Processo</b><span>Controle único de demandas e registro de cada mudança com antes, depois, motivo e como reverter.</span></div><div><b>Solução</b><span>Preço mínimo e preço-alvo por anúncio, Ads orientados pela margem real, auditoria de cadastro e rotina de produtos novos e kits.</span></div><div><b>Resultado</b><span>Margem após Ads estimada de cerca de 4% para 8% sem pausar campanhas e Full de 12 para 30 dias de cobertura no produto campeão.</span></div></div>
         </div>
         <div class="panel">
-          <h4>Primeiras semanas</h4>
-          <ul><li>154 demandas registradas e 51 concluídas, com prazo e evidência</li><li>ROAS objetivo recalculado pela margem real, sem pausar campanhas</li><li>Notas Flex sem NF-e corrigidas e emitidas a partir do pedido no Bling</li><li>E-commerce na Nuvemshop configurado do zero em menos de 10 dias</li><li>Agentes de IA com rotinas agendadas e resumo diário ao cliente</li></ul><p class="note">Sem nome de cliente nem valores em reais.</p>
+          <h4>Até 22/12/2026</h4>
+          <ul><li>459 demandas registradas e 287 concluídas em cinco semanas, com prazo e evidência</li><li>Reputação de MercadoLíder para MercadoLíder Gold em sete semanas</li><li>Shopee com vendas 244% maiores no primeiro mês de gestão</li><li>ROAS objetivo recalculado pela margem real, sem pausar campanhas</li><li>Notas Flex sem NF-e corrigidas e emitidas a partir do pedido no Bling</li><li>E-commerce na Nuvemshop configurado do zero em menos de 10 dias</li><li>Agentes de IA com rotinas agendadas e resumo diário ao cliente</li></ul><p class="note">Sem nome de cliente nem valores em reais. <a href="cases/index.html">Ver os 13 cases com telas</a>.</p>
         </div>
       </article>
 <article class="more card c5 pc" data-a="sap">

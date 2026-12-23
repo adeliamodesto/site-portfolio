@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cases de gestão de marketplace com telas reais | Adélia Modesto</title>
+<meta name="claude:search" content="Página de portfólio com cases reais de gestão de marketplace (Mercado Livre, Shopee, loja própria, ERP e hub), cada um com problema, o que foi feito, decisão e telas reais anonimizadas. Fundo claro, títulos em serifa e blocos coloridos no estilo do site pessoal. Também chamado de cases, provas de trabalho ou portfólio de marketplace.">
+<meta name="description" content="Cases reais da gestão de marketplace que conduzo hoje: reputação MercadoLíder Gold, Shopee +244% em vendas, margem remedida item a item, precificação, estoque, cadastro e fiscal. Telas reais, sem nome do cliente.">
+<meta name="theme-color" content="#E5E5DC">
+<link rel="canonical" href="https://adeliamodesto.com.br/cases/">
+<meta property="og:type" content="website"><meta property="og:image" content="https://adeliamodesto.com.br/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://adeliamodesto.com.br/assets/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Cases de gestão de marketplace com telas reais | Adélia Modesto">
+<meta property="og:description" content="Cases reais da gestão de marketplace que conduzo hoje: reputação MercadoLíder Gold, Shopee +244% em vendas, margem remedida item a item, precificação, estoque, cadastro e fiscal. Telas reais, sem nome do cliente.">
+<meta property="og:url" content="https://adeliamodesto.com.br/cases/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700;1,9..144,900&family=Montserrat:ital,wght@0,200;0,400;0,500;0,600;0,700;0,800;1,200;1,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --alabaster:#E5E5DC; --ink:#2B2A29; --blue:#4559E0; --lav:#F4C4EB;
+  --lime:#CCF656; --pumpkin:#FE7626; --mikado:#FEC42E; --white:#FBFBF7;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Montserrat',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --r:28px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{font-family:var(--sans);background:var(--alabaster);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.serif{font-family:var(--serif)}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(2.3rem,6vw,4.6rem)}
+em{font-style:italic;font-weight:700}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--ink);border-radius:999px;padding:.45rem .95rem;background:var(--white)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:.95rem 1.6rem;background:var(--ink);color:var(--alabaster);box-shadow:4px 4px 0 var(--ink);transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.alt{background:var(--lime);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:12px 0;transition:background .25s,box-shadow .25s}
+.nav.stuck{background:rgba(229,229,220,.92);backdrop-filter:blur(10px);box-shadow:0 2px 0 var(--ink)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-family:var(--serif);font-weight:900;font-size:1.35rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.brand i{width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-size:1.15rem;border:2px solid var(--ink)}
+.links{display:flex;gap:.3rem;align-items:center}
+.links a{text-decoration:none;font-weight:600;font-size:.92rem;padding:.5rem .9rem;border-radius:999px}
+.links a:hover{background:var(--ink);color:var(--alabaster)}
+.links a.cta{background:var(--lime);border:2px solid var(--ink)}
+.burger{display:none;background:var(--ink);color:var(--alabaster);border:0;border-radius:999px;padding:.6rem 1.1rem;font:700 .9rem var(--sans);cursor:pointer}
+
+/* hero */
+.hero{position:relative;padding:150px 0 70px;min-height:94vh;display:flex;align-items:center}
+.hero h1{font-size:clamp(3.2rem,10.5vw,9rem);margin:1.4rem 0 1.4rem}
+.hero h1 .hl{display:inline-block;background:var(--lime);padding:0 .15em;border-radius:.18em;transform:rotate(-1.5deg)}
+.hero h1 .hl2{color:var(--blue);font-style:italic}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:640px;font-weight:500}
+.hero .actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+.facts{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.6rem}
+.fact{border:2px solid var(--ink);border-radius:18px;padding:.7rem 1.1rem;background:var(--white);font-weight:600;font-size:.9rem}
+.fact b{font-family:var(--serif);font-size:1.5rem;font-weight:900;display:block;line-height:1.1}
+.deco{position:absolute;pointer-events:none}
+.d1{right:4%;top:140px;width:clamp(90px,16vw,210px);animation:spin 28s linear infinite}
+.d2{right:18%;bottom:60px;width:clamp(60px,9vw,120px);animation:float 6s ease-in-out infinite}
+.d3{right:2%;bottom:140px;width:clamp(100px,14vw,190px)}
+.sticker{position:absolute;right:7%;top:48%;transform:rotate(10deg);background:var(--pumpkin);color:var(--ink);border:2px solid var(--ink);border-radius:50%;width:clamp(110px,15vw,170px);aspect-ratio:1;display:grid;place-items:center;text-align:center;font:900 clamp(.8rem,1.4vw,1.05rem)/1.15 var(--serif);padding:.8rem;box-shadow:5px 5px 0 var(--ink);animation:wob 5s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-16px) rotate(8deg)}}
+@keyframes wob{50%{transform:rotate(-4deg) scale(1.04)}}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--alabaster);border-block:2px solid var(--ink);overflow:hidden;padding:1rem 0;transform:rotate(-1.2deg);margin:30px -20px;}
+.track{display:flex;gap:2.2rem;width:max-content;animation:slide 130s linear infinite;font:900 clamp(1.3rem,3vw,2rem) var(--serif);white-space:nowrap}
+.track span{display:inline-flex;align-items:center;gap:2.2rem}
+.track svg{width:26px;height:26px;color:var(--mikado)}
+.marquee:hover .track{animation-play-state:paused}@media (prefers-reduced-motion:reduce){.track{animation:none}}@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:90px 0}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1.2rem;margin-bottom:3rem}
+.head p{max-width:420px;font-weight:500}
+
+/* projetos */
+.stack{display:grid;gap:28px}
+.card{position:relative;border:2px solid var(--ink);border-radius:var(--r);padding:clamp(1.4rem,4vw,3rem);box-shadow:8px 8px 0 var(--ink);display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;overflow:hidden}
+.card .num{font:900 clamp(4rem,10vw,8rem)/.85 var(--serif);opacity:.95}
+.card h3{font-size:clamp(2rem,4.8vw,3.6rem);margin:.5rem 0 1rem}
+.card p{font-weight:500;margin-bottom:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{border:2px solid var(--ink);border-radius:999px;padding:.25rem .8rem;font-size:.8rem;font-weight:700;background:rgba(251,251,247,.7)}
+.status{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--alabaster);border-radius:999px;padding:.35rem .9rem}
+.panel{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:1.3rem 1.4rem}
+.panel h4{font:900 1.15rem var(--serif);margin-bottom:.6rem}
+.panel ul{list-style:none;display:grid;gap:.55rem}
+.panel li{display:flex;gap:.6rem;font-size:.95rem;font-weight:500}
+.panel li::before{content:"✦";color:var(--pumpkin);font-weight:900;flex:none}
+.c1{background:var(--lav)} .c2{background:var(--mikado)} .c3{background:var(--pumpkin)} .c4{background:var(--lime)} .c5{background:#AEB8F7} .c6{background:#F4EFD8}
+.note{font-size:.82rem;font-weight:600;margin-top:.9rem;opacity:.85}
+@media(min-width:900px){
+  .stack .card{position:sticky;top:calc(92px + var(--i)*16px)}
+  .stack{gap:60px}
+}
+
+/* servicos */
+.dark{background:var(--ink);color:var(--alabaster);border-radius:46px;margin:0 12px}
+.dark .kicker{background:transparent;border-color:var(--alabaster)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.s{border:2px solid var(--alabaster);border-radius:24px;padding:1.6rem;display:flex;flex-direction:column;gap:.8rem;transition:transform .2s,background .2s,color .2s}
+.s:hover{transform:translateY(-6px) rotate(-.6deg);background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.s .n{font:900 2.6rem/1 var(--serif);color:var(--mikado)}
+.s:hover .n{color:var(--ink)}
+.s h3{font-size:1.7rem}
+.s ul{list-style:none;display:grid;gap:.4rem;font-size:.93rem;font-weight:500}
+.s li::before{content:"→ "}
+.s a{margin-top:auto;font-weight:700;text-underline-offset:4px}
+
+/* metodo */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;counter-reset:s}
+.step{border:2px solid var(--ink);border-radius:24px;padding:1.5rem;background:var(--white);counter-increment:s;position:relative}
+.step::before{content:counter(s);position:absolute;top:-22px;left:20px;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;border:2px solid var(--ink);display:grid;place-items:center;font:900 1.3rem var(--serif)}
+.step h3{font-size:1.45rem;margin:.6rem 0 .5rem}
+.step p{font-size:.95rem;font-weight:500}
+
+/* sobre */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.about p{font-weight:500;margin-bottom:1rem;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
+.chip{border:2px solid var(--ink);border-radius:999px;padding:.4rem .95rem;font-weight:700;font-size:.85rem;background:var(--white)}
+.chip:nth-child(5n+1){background:var(--lime)} .chip:nth-child(5n+2){background:var(--lav)} .chip:nth-child(5n+3){background:var(--mikado)} .chip:nth-child(5n+4){background:#AEB8F7}
+.tl{border-left:3px solid var(--ink);padding-left:1.4rem;display:grid;gap:1.4rem}
+.tl div{position:relative}
+.tl div::before{content:"";position:absolute;left:-1.95rem;top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--pumpkin);border:2px solid var(--ink)}
+.tl b{font:900 1.25rem var(--serif);display:block}
+.tl span{font-weight:500;font-size:.95rem}
+
+/* contato */
+.contact{background:var(--blue);color:#fff;border:2px solid var(--ink);border-radius:46px;padding:clamp(2rem,6vw,5rem);margin:0 12px 60px;position:relative;overflow:hidden;box-shadow:10px 10px 0 var(--ink)}
+.contact h2{font-size:clamp(2.6rem,8vw,6.5rem)}
+.contact h2 em{color:var(--lime)}
+.contact p{max-width:560px;font-weight:500;margin:1.2rem 0 2rem;font-size:1.1rem}
+.social{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.social a{border:2px solid #fff;border-radius:999px;padding:.55rem 1.1rem;font-weight:700;font-size:.9rem;text-decoration:none}
+.social a:hover{background:#fff;color:var(--blue)}
+.contact .btn{background:var(--lime);color:var(--ink)}
+footer{padding:10px 0 50px;font-size:.85rem;font-weight:600;text-align:center}
+
+.s p{font-size:.95rem;font-weight:500}
+.tag2{display:inline-block;border:2px solid var(--mikado);color:var(--mikado);border-radius:999px;padding:.2rem .75rem;font-size:.78rem;font-weight:700;align-self:flex-start}
+.s:hover .tag2{color:var(--ink);border-color:var(--ink)}
+.also{margin-top:2.2rem;font-weight:500;font-size:1.02rem;max-width:760px}
+.also a{font-weight:700;margin-left:.4rem;text-underline-offset:4px}
+.areas-title{font-size:clamp(1.6rem,3.4vw,2.4rem);margin:3.2rem 0 1.4rem}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.area{border:2px solid var(--ink);border-radius:22px;padding:1.3rem;box-shadow:5px 5px 0 var(--ink)}
+.area h3{font-size:1.3rem;margin-bottom:.5rem}
+.area p{font-size:.9rem;font-weight:500}
+.a1{background:var(--pumpkin)} .a2{background:#AEB8F7} .a3{background:var(--lime)} .a4{background:var(--mikado)} .a5{background:var(--lav)}
+.ar{align-self:flex-start;border-radius:999px;padding:.2rem .7rem;font-size:.72rem;font-weight:700;color:var(--ink);letter-spacing:.04em}
+.s .ar{margin-top:-.2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.flt{font:700 .9rem var(--sans);border:2px solid var(--ink);background:var(--white);color:var(--ink);border-radius:999px;padding:.55rem 1.1rem;cursor:pointer}
+.flt.on,.flt:hover{background:var(--ink);color:var(--alabaster)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:26px}
+.pgrid .card{grid-template-columns:1fr;box-shadow:6px 6px 0 var(--ink)}
+.pgrid .card h3{font-size:clamp(1.7rem,3vw,2.4rem)}
+.pc.hide{display:none}
+@media(min-width:900px){.pgrid .card{position:relative;top:auto}}
+
+.fio{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;border:2px solid var(--ink);border-radius:var(--r);background:var(--white);padding:clamp(1.4rem,4vw,3rem);box-shadow:8px 8px 0 var(--ink)}
+.fio h2{font-size:clamp(1.9rem,4.4vw,3.4rem);margin:1rem 0 1rem}
+.fio p{font-weight:500}
+.pil{display:grid;gap:12px}
+.pil div{border:2px solid var(--ink);border-radius:18px;padding:.9rem 1.1rem}
+.pil b{font:900 1.3rem var(--serif);display:block}
+.pil span{font-size:.92rem;font-weight:500}
+.pil div:nth-child(1){background:var(--lav)} .pil div:nth-child(2){background:#AEB8F7} .pil div:nth-child(3){background:var(--lime)}
+.loop{margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.a6{background:#F4EFD8}
+.cps{display:grid;gap:.45rem;margin-top:1.1rem;font-size:.93rem}
+.cps div{display:grid;grid-template-columns:96px 1fr;gap:.7rem;border-top:2px solid var(--ink);padding-top:.5rem}
+.cps b{font-weight:700;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;padding-top:.15rem}
+.cps span{font-weight:500}
+.cta2{margin-top:auto;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.cta2 a{margin-top:0}
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{border:2px solid var(--ink);border-radius:20px;background:var(--white);padding:1rem 1.3rem}
+.faq summary{cursor:pointer;font:900 1.15rem var(--serif);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin-top:.7rem;font-weight:500;font-size:.98rem}
+.foot2{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.3rem;margin-top:.6rem}
+.foot2 a{text-underline-offset:4px}
+
+@media(min-width:900px){.areas{grid-template-columns:repeat(3,1fr)}}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.num{border:2px solid var(--ink);border-radius:20px;padding:1rem 1.1rem;background:var(--white)}
+.num b{font:900 clamp(1.6rem,3vw,2.2rem)/1.05 var(--serif);display:block}
+.num span{font-size:.85rem;font-weight:600}
+.num:nth-child(6n+1){background:var(--lav)} .num:nth-child(6n+2){background:var(--mikado)} .num:nth-child(6n+3){background:var(--lime)} .num:nth-child(6n+4){background:#AEB8F7} .num:nth-child(6n+5){background:var(--pumpkin)} .num:nth-child(6n+6){background:#F4EFD8}
+.numnote{margin-top:.9rem;font-size:.82rem;font-weight:600;opacity:.85}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:899px){
+  body{font-size:16px}
+  .links{position:fixed;inset:64px 12px auto 12px;background:var(--alabaster);border:2px solid var(--ink);border-radius:24px;padding:1rem;flex-direction:column;align-items:stretch;display:none;box-shadow:6px 6px 0 var(--ink)}
+  .links.open{display:flex}
+  .links a{text-align:center;font-size:1.05rem}
+  .burger{display:block}
+  .card{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .fio{grid-template-columns:1fr}
+  .cps div{grid-template-columns:1fr;gap:.1rem}
+  .hero{padding-top:120px}
+  .sticker{top:auto;bottom:6%;right:4%}
+  .d1{top:78px;right:-14px;width:64px;opacity:.9}
+  .dark,.contact{margin-inline:6px;border-radius:32px}
+  section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+
+.lp-hero{padding:130px 0 50px}
+.lp-hero h1{font-size:clamp(2.4rem,7vw,5.2rem);margin:1.2rem 0 1.2rem;max-width:15ch}
+.lp-hero h1{max-width:20ch}
+.lp-hero p.lead{font-size:clamp(1.05rem,2vw,1.3rem);max-width:680px;font-weight:500}
+.lp-hero .actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.8rem}
+.lp-sec{padding:50px 0}
+.lp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.lp-box{border:2px solid var(--ink);border-radius:24px;padding:1.5rem;background:var(--white);box-shadow:5px 5px 0 var(--ink)}
+.lp-box h3{font-size:1.5rem;margin-bottom:.8rem}
+.lp-box ul{list-style:none;display:grid;gap:.55rem;font-weight:500;font-size:.98rem}
+.lp-box li{display:flex;gap:.6rem}
+.lp-box li::before{content:"\2726";color:var(--pumpkin);font-weight:900;flex:none}
+.lp-proof{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.lp-final{background:var(--blue);color:#fff;border:2px solid var(--ink);border-radius:36px;padding:clamp(2rem,6vw,4rem);margin:30px 12px 50px;box-shadow:8px 8px 0 var(--ink)}
+.lp-final h2{font-size:clamp(2rem,5.5vw,4rem)}
+.lp-final h2 em{color:var(--lime)}
+.lp-final p{max-width:560px;font-weight:500;margin:1rem 0 1.6rem}
+.lp-final .btn{background:var(--lime);color:var(--ink)}
+.lp-back{font-weight:700;text-underline-offset:4px}
+@media(max-width:700px){.lp-hero>.deco{width:46px!important;right:10px!important;top:44px!important}.lp-hero .kicker{max-width:calc(100% - 62px)}.hero h1{max-width:calc(100% - 46px)}.hero .d1{top:70px}}</style>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"><link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><style>
+/* identidade: nome estilizado, submarca e elementos reais */
+.brand{gap:.6rem;font-family:var(--sans);font-size:1.15rem;letter-spacing:-.01em;line-height:1;font-weight:400}
+.brand .bsub{width:24px;height:29px;color:var(--blue);flex:none}
+.bname b{font-weight:800}.bname .lt{font-weight:200;font-style:italic;font-size:1.06em}
+.fsig{display:flex;justify-content:center;align-items:center;gap:.7rem;font-size:1.6rem;margin:0 0 .9rem;font-family:var(--sans);line-height:1}
+.fsig .bsub{width:30px;height:36px;color:var(--blue)}
+.cta2 a,.foot2 a{display:inline-flex;align-items:center;min-height:40px}
+.foot2 a{padding:0 .3rem}
+.d4{left:-2%;bottom:-34px;width:clamp(110px,13vw,190px);transform:rotate(-8deg);opacity:.95;z-index:0}
+.about>div:first-child{position:relative}
+.sig{position:absolute;right:0;top:-6px;width:96px;height:112px;pointer-events:none}
+.sig .sg1{position:absolute;inset:0;width:100%;height:100%}
+.sig .sg2{position:absolute;left:50%;top:52%;width:40px;height:48px;transform:translate(-50%,-50%)}
+@media(max-width:900px){.sig{display:none}}
+@media(max-width:700px){.d4,.contact .deco.cb{display:none}.fsig{font-size:1.35rem}}
+</style>
+<style>/*faqtap*/.faq summary{padding:.6rem 0;margin:-.6rem 0}</style><style>
+/* cases */
+.cx-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:2.2rem}
+.cx-nums div{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:1.1rem 1.2rem;box-shadow:4px 4px 0 var(--ink)}
+.cx-nums div:nth-child(1){background:var(--lime)}.cx-nums div:nth-child(3){background:var(--lav)}
+.cx-nums b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.05;margin-bottom:.35rem}
+.cx-nums span{font-size:.92rem;font-weight:500}
+.cx-jump{display:flex;flex-wrap:wrap;gap:.5rem;margin:2.4rem 0 0}
+.cx-jump a{text-decoration:none;font-weight:600;font-size:.9rem;border:2px solid var(--ink);border-radius:999px;padding:.5rem 1rem;background:var(--white);min-height:44px;display:inline-flex;align-items:center}
+.cx-jump a:hover{background:var(--ink);color:var(--alabaster)}
+.cx-group{padding:3.6rem 0 1rem}
+.cx-group>.wrap>h2{font-size:clamp(1.9rem,4.4vw,3.2rem);margin-bottom:.6rem}
+.cx-group>.wrap>p.gl{max-width:62ch;font-weight:500;margin-bottom:1.8rem}
+.cx{background:var(--white);border:2px solid var(--ink);border-radius:var(--r);box-shadow:6px 6px 0 var(--ink);padding:clamp(1.3rem,3vw,2.2rem);margin-bottom:1.8rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(1.2rem,3vw,2.4rem)}
+.cx .tag-n{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.06em;background:var(--ink);color:var(--alabaster);border-radius:999px;padding:.3rem .8rem;margin-bottom:.9rem}
+.cx h3{font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.08;margin-bottom:1rem}
+.cx .kpi{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.cx .kpi span{border:2px solid var(--ink);border-radius:14px;padding:.45rem .75rem;font-size:.86rem;font-weight:500;background:var(--alabaster)}
+.cx .kpi b{font-family:var(--serif);font-weight:900;font-size:1.15rem;display:block;line-height:1.1}
+.cx .kpi span:first-child{background:var(--lime)}
+.cx h4{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:1rem 0 .35rem}
+.cx p,.cx li{font-size:.98rem}
+.cx ul{padding-left:1.1rem}.cx li{margin:.25rem 0}
+.cx .dec{background:var(--lav);border-radius:16px;padding:.8rem 1rem;margin-top:1rem;font-weight:500}
+.cx .tools{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.cx .tools span{font-size:.78rem;font-weight:600;border:1.5px solid var(--ink);border-radius:999px;padding:.2rem .65rem}
+.cx .shots{display:flex;flex-direction:column;gap:1rem}
+.cx figure{margin:0}
+.cx figure button{all:unset;cursor:zoom-in;display:block;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff}
+.cx figure button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.cx figure img{width:100%;height:auto}
+.cx figcaption{font-size:.82rem;margin-top:.45rem;font-weight:500;opacity:.85}
+.cx .note{font-size:.8rem;margin-top:1rem;opacity:.75}
+.cx-how{background:var(--ink);color:var(--alabaster);border-radius:var(--r);padding:clamp(1.5rem,4vw,2.8rem);margin:2rem 0 1rem}
+.cx-how h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:1rem}
+.cx-how ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 2rem;padding-left:1.1rem}
+.cx-how p{margin-top:1.2rem;max-width:62ch}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1400px,96vw);max-height:94vh}
+dialog.lb::backdrop{background:rgba(20,20,20,.82)}
+dialog.lb img{max-width:100%;max-height:86vh;border-radius:12px;background:#fff}
+dialog.lb p{color:#fff;font-size:.9rem;margin-top:.6rem}
+dialog.lb button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;border-radius:999px;border:2px solid var(--ink);background:var(--lime);font-weight:800;font-size:1rem;cursor:pointer}
+@media(max-width:900px){.cx{grid-template-columns:minmax(0,1fr)}.cx-nums{grid-template-columns:repeat(2,minmax(0,1fr))}.cx-how ul{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.rv{transition:none!important}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="blob" viewBox="0 0 590 700"><path fill="currentColor" fill-rule="evenodd" d="M183,4 L173,9 L165,15 L159,21 L152,31 L146,47 L145,65 L139,78 L123,93 L70,129 L25,165 L16,174 L7,186 L2,196 L0,204 L0,215 L6,231 L14,242 L65,294 L72,304 L78,316 L82,331 L81,353 L77,365 L72,375 L63,388 L51,402 L14,440 L7,450 L1,465 L2,478 L7,486 L15,494 L31,505 L57,519 L72,529 L84,540 L89,547 L92,554 L93,567 L90,579 L85,590 L66,620 L56,639 L53,649 L54,663 L58,670 L65,677 L78,685 L99,692 L114,695 L128,696 L129,697 L140,697 L141,698 L161,698 L162,699 L196,699 L197,698 L202,698 L203,699 L385,699 L386,698 L391,698 L392,699 L427,699 L428,698 L448,698 L449,697 L468,696 L469,695 L485,693 L506,687 L518,681 L530,671 L535,662 L536,651 L534,642 L528,629 L510,601 L498,577 L496,569 L496,558 L498,551 L503,542 L513,532 L530,520 L551,509 L575,493 L584,483 L588,473 L587,462 L580,447 L567,431 L535,399 L522,383 L515,372 L509,358 L507,349 L507,329 L511,315 L516,305 L523,295 L535,281 L573,244 L582,232 L587,222 L589,213 L589,206 L586,194 L576,178 L558,160 L520,130 L467,94 L449,77 L443,63 L442,46 L435,29 L430,22 L422,14 L405,4 L389,0 L199,0Z"/></symbol>
+<symbol id="spiral" viewBox="0 0 415 700"><path fill="currentColor" fill-rule="evenodd" d="M22,56 L20,58 L19,62 L22,71 L26,74 L30,74 L55,66 L91,58 L96,58 L109,55 L116,55 L117,54 L124,54 L125,53 L133,53 L134,52 L146,52 L147,51 L202,51 L203,52 L214,52 L215,53 L238,55 L264,60 L295,69 L316,81 L339,103 L354,125 L361,140 L367,160 L368,172 L369,173 L368,194 L363,211 L356,223 L342,238 L331,245 L327,244 L324,241 L300,226 L258,206 L170,174 L139,167 L118,167 L104,171 L91,179 L82,188 L77,195 L72,205 L69,216 L70,240 L72,246 L80,260 L91,271 L98,276 L112,283 L132,290 L153,295 L173,297 L174,298 L184,298 L185,299 L231,298 L232,297 L253,295 L279,289 L298,283 L313,277 L326,270 L329,270 L341,280 L354,297 L360,310 L363,321 L364,340 L359,362 L351,378 L346,383 L342,383 L335,379 L316,372 L289,366 L262,364 L261,363 L246,363 L245,362 L218,362 L204,365 L189,373 L181,382 L177,392 L178,410 L182,419 L187,426 L194,433 L204,440 L217,446 L228,449 L260,450 L261,449 L278,447 L293,443 L309,437 L325,429 L336,422 L347,413 L353,414 L359,420 L367,431 L371,439 L375,452 L376,473 L370,497 L361,513 L356,515 L341,507 L321,501 L295,500 L294,501 L284,502 L270,507 L262,512 L256,518 L253,524 L253,535 L257,543 L265,551 L271,555 L291,563 L301,564 L302,565 L322,564 L340,557 L357,546 L361,547 L365,551 L371,565 L372,576 L373,577 L372,593 L366,612 L359,624 L347,637 L339,643 L325,649 L322,653 L324,664 L327,667 L332,667 L346,661 L359,652 L369,642 L379,628 L385,616 L389,604 L391,594 L391,583 L392,582 L391,568 L389,559 L383,544 L374,531 L374,528 L383,514 L391,494 L395,473 L394,451 L392,442 L385,424 L374,408 L364,398 L364,392 L369,385 L375,373 L380,358 L382,348 L382,338 L383,337 L382,321 L378,304 L369,285 L357,269 L346,259 L355,252 L368,239 L375,229 L382,215 L387,196 L388,174 L387,173 L386,158 L379,134 L370,115 L362,102 L352,89 L335,72 L317,59 L296,49 L251,38 L233,36 L232,35 L225,35 L224,34 L203,33 L202,32 L134,33 L133,34 L124,34 L123,35 L102,37 L70,43ZM274,530 L277,525 L290,520 L314,519 L327,522 L336,526 L339,530 L339,533 L336,537 L325,543 L316,546 L302,546 L290,543 L278,537 L275,534ZM196,395 L202,387 L213,382 L218,382 L219,381 L246,381 L247,382 L261,382 L262,383 L281,384 L282,385 L288,385 L303,388 L325,396 L327,399 L327,403 L324,407 L313,414 L296,422 L281,427 L261,431 L235,431 L218,426 L207,419 L201,413 L196,404ZM88,218 L94,204 L107,191 L120,186 L139,186 L157,190 L179,197 L182,199 L221,212 L259,227 L282,238 L301,249 L304,252 L304,258 L301,261 L286,267 L260,274 L239,277 L238,278 L217,279 L216,280 L187,280 L186,279 L175,279 L174,278 L155,276 L126,268 L116,264 L104,257 L95,248 L90,240 L87,227Z"/></symbol>
+<symbol id="star" viewBox="0 0 680 700"><path fill="currentColor" fill-rule="evenodd" d="M193,48 L192,53 L216,148 L220,159 L221,166 L223,170 L231,201 L240,228 L240,231 L252,264 L251,265 L226,267 L202,272 L191,273 L131,285 L117,289 L103,291 L94,294 L81,296 L24,310 L5,316 L1,318 L1,320 L30,329 L60,336 L64,338 L203,372 L207,372 L245,381 L251,381 L253,383 L251,385 L243,402 L215,473 L213,481 L208,492 L191,540 L191,543 L183,566 L183,572 L190,570 L211,558 L275,516 L330,477 L361,452 L381,489 L449,606 L497,686 L505,698 L507,699 L509,696 L509,690 L510,689 L510,665 L511,664 L508,556 L507,555 L505,511 L504,510 L504,498 L503,497 L500,460 L499,459 L499,452 L496,436 L493,429 L494,428 L507,427 L534,420 L592,401 L595,399 L606,396 L650,379 L664,372 L666,372 L678,365 L678,360 L670,353 L625,327 L586,307 L584,307 L537,284 L502,270 L491,268 L489,266 L495,256 L506,229 L545,117 L545,114 L552,95 L552,92 L557,79 L557,76 L570,35 L576,11 L577,1 L575,0 L572,1 L557,12 L497,63 L412,141 L389,164 L379,176 L363,160 L350,149 L279,97 L249,77 L216,57 L200,49Z"/></symbol>
+<symbol id="ast" viewBox="0 0 700 654"><path fill="currentColor" fill-rule="evenodd" d="M173,16 L171,19 L171,22 L179,48 L192,75 L192,77 L210,112 L261,200 L327,302 L326,303 L285,262 L235,218 L194,187 L150,160 L131,151 L111,144 L102,142 L86,142 L81,144 L78,147 L76,152 L76,157 L79,166 L91,184 L111,204 L135,223 L165,243 L198,262 L240,283 L242,283 L274,298 L323,317 L318,318 L317,317 L308,317 L298,315 L254,312 L253,311 L240,311 L239,310 L209,309 L208,308 L153,307 L152,306 L112,306 L111,307 L68,308 L67,309 L48,310 L47,311 L29,313 L16,316 L4,321 L1,324 L0,328 L4,332 L10,335 L34,341 L56,343 L57,344 L67,344 L68,345 L109,346 L110,347 L154,347 L155,346 L209,345 L210,344 L240,343 L241,342 L288,339 L289,338 L308,337 L318,335 L323,336 L276,354 L221,378 L179,399 L144,419 L110,442 L94,455 L80,469 L74,477 L70,485 L71,494 L76,497 L84,498 L108,493 L131,484 L171,463 L197,447 L240,417 L280,386 L327,346 L328,347 L296,392 L258,450 L229,498 L209,534 L193,566 L181,594 L173,621 L174,631 L177,633 L184,630 L194,621 L217,592 L238,560 L257,528 L282,480 L284,478 L309,428 L309,426 L318,409 L318,407 L342,356 L343,361 L342,362 L342,367 L340,373 L336,403 L334,410 L334,417 L333,418 L330,449 L329,450 L328,469 L327,470 L327,482 L326,483 L325,523 L324,524 L326,581 L327,582 L329,604 L333,622 L339,639 L343,646 L349,652 L356,653 L359,652 L366,644 L372,630 L378,600 L379,579 L380,578 L380,527 L379,526 L379,510 L378,509 L378,498 L377,497 L377,487 L376,486 L376,477 L375,476 L373,453 L372,452 L372,446 L371,445 L371,439 L370,438 L365,403 L355,358 L356,355 L405,455 L407,457 L431,503 L458,549 L483,587 L501,611 L517,628 L525,633 L529,633 L531,630 L531,623 L525,602 L513,574 L495,539 L446,457 L406,397 L371,348 L372,347 L416,385 L480,435 L519,462 L550,481 L583,498 L595,503 L613,508 L622,508 L627,504 L627,500 L624,493 L618,485 L599,466 L572,445 L536,421 L473,385 L417,357 L415,357 L375,338 L376,337 L381,337 L382,338 L398,339 L407,341 L416,341 L417,342 L426,342 L427,343 L436,343 L437,344 L446,344 L447,345 L458,345 L459,346 L471,346 L472,347 L500,348 L501,349 L521,349 L522,350 L607,350 L608,349 L623,349 L624,348 L651,346 L676,341 L688,337 L695,333 L698,330 L699,325 L692,318 L672,311 L657,308 L644,307 L643,306 L623,305 L622,304 L607,304 L606,303 L502,304 L501,305 L486,305 L485,306 L472,306 L471,307 L437,309 L436,310 L417,311 L416,312 L399,313 L398,314 L391,314 L382,316 L376,316 L375,315 L415,296 L417,296 L469,270 L507,249 L561,215 L589,194 L611,174 L624,157 L626,152 L625,146 L620,143 L612,143 L591,149 L563,162 L529,182 L502,200 L456,234 L405,276 L371,307 L370,305 L402,261 L444,198 L486,129 L504,96 L521,60 L529,38 L531,30 L531,21 L529,19 L524,20 L511,31 L490,57 L460,102 L434,146 L411,188 L357,297 L356,292 L364,259 L364,254 L366,248 L366,243 L371,219 L372,206 L373,205 L375,181 L376,180 L376,170 L377,169 L378,140 L379,139 L379,98 L378,97 L378,83 L377,82 L376,65 L368,30 L360,13 L350,2 L345,0 L339,0 L329,7 L321,21 L316,36 L313,51 L312,65 L311,66 L311,77 L310,78 L310,123 L311,124 L311,138 L312,139 L312,149 L313,150 L315,175 L316,176 L318,195 L327,242 L340,292 L339,296 L285,186 L242,108 L222,75 L201,44 L186,25 L180,19Z"/></symbol>
+<symbol id="sub" viewBox="0 0 675 800"><path fill="currentColor" fill-rule="evenodd" d="M70,30 L70,183 L81,184 L88,186 L101,186 L102,187 L119,188 L120,189 L131,189 L132,190 L182,191 L183,190 L207,189 L208,188 L215,188 L222,186 L232,186 L237,184 L252,182 L260,179 L268,178 L277,174 L280,174 L289,170 L292,170 L297,167 L299,167 L311,161 L313,161 L317,158 L323,156 L326,153 L330,152 L341,144 L347,141 L351,137 L364,128 L412,79 L432,64 L434,64 L440,60 L442,60 L455,54 L458,54 L462,52 L475,51 L476,50 L497,50 L504,52 L510,52 L514,54 L517,54 L520,56 L523,56 L527,59 L532,60 L535,63 L542,66 L546,70 L551,73 L564,86 L572,96 L572,98 L574,100 L581,115 L581,118 L584,127 L584,133 L585,134 L585,145 L584,146 L584,152 L581,161 L581,165 L572,185 L565,196 L559,203 L543,219 L522,235 L517,238 L515,238 L512,241 L505,244 L503,246 L501,246 L485,255 L482,255 L476,259 L473,259 L471,261 L461,264 L457,267 L453,267 L451,269 L441,272 L436,275 L428,277 L423,280 L419,280 L417,282 L406,285 L401,288 L398,288 L390,292 L382,294 L369,300 L351,306 L347,309 L344,309 L342,311 L340,311 L333,315 L322,319 L318,322 L313,323 L309,326 L306,326 L304,328 L293,333 L291,333 L286,336 L284,336 L280,339 L275,340 L271,343 L268,343 L266,345 L253,351 L251,351 L242,356 L240,356 L234,360 L229,361 L227,363 L223,364 L219,367 L215,368 L199,377 L197,377 L184,385 L182,385 L180,387 L168,393 L163,397 L158,399 L155,402 L150,404 L144,409 L133,415 L129,419 L122,423 L98,445 L89,455 L76,474 L62,502 L60,510 L57,516 L57,520 L55,523 L55,526 L53,530 L52,541 L51,542 L50,553 L49,554 L49,562 L48,563 L48,590 L49,591 L49,599 L50,600 L50,606 L52,612 L53,623 L65,659 L69,666 L70,670 L73,673 L74,677 L78,682 L82,690 L87,695 L94,705 L112,723 L126,734 L134,738 L137,741 L144,744 L146,746 L152,748 L156,751 L159,751 L161,753 L172,756 L175,758 L182,759 L193,763 L200,763 L201,764 L206,764 L212,766 L220,766 L221,767 L254,767 L255,766 L263,766 L264,765 L269,765 L276,763 L283,763 L296,759 L301,759 L305,757 L308,757 L311,755 L316,755 L322,752 L329,751 L332,749 L335,749 L341,746 L350,744 L352,742 L356,742 L364,738 L367,738 L375,734 L378,734 L386,730 L394,728 L399,725 L402,725 L407,722 L415,720 L420,717 L423,717 L431,713 L435,713 L437,711 L442,710 L445,708 L448,708 L451,712 L451,715 L455,722 L460,736 L470,752 L482,762 L492,765 L495,767 L502,767 L509,769 L521,769 L522,770 L556,770 L557,769 L581,769 L582,768 L602,768 L603,767 L625,767 L626,766 L626,429 L462,429 L462,543 L461,544 L461,592 L460,593 L459,644 L455,656 L455,659 L449,671 L444,677 L433,687 L426,690 L424,692 L418,693 L410,697 L404,697 L403,698 L395,699 L394,700 L389,700 L388,701 L373,701 L372,702 L351,703 L350,704 L342,704 L341,705 L309,705 L308,704 L302,704 L301,703 L298,703 L293,701 L288,701 L282,699 L267,692 L256,685 L239,668 L227,648 L225,641 L223,639 L223,635 L221,632 L221,629 L219,625 L219,620 L218,619 L218,615 L217,614 L217,610 L215,604 L215,591 L214,590 L214,579 L213,578 L213,558 L214,557 L215,534 L216,533 L217,524 L219,519 L220,510 L229,484 L234,473 L236,471 L238,465 L248,450 L249,447 L252,444 L253,441 L272,418 L285,405 L298,394 L303,391 L309,385 L319,379 L323,375 L329,372 L335,367 L343,363 L359,352 L366,349 L369,346 L374,344 L381,339 L385,338 L388,335 L395,332 L409,323 L415,321 L418,318 L434,310 L450,300 L452,300 L457,296 L463,294 L479,284 L486,281 L488,279 L490,279 L495,275 L499,274 L502,271 L508,269 L526,258 L528,258 L530,256 L537,253 L539,251 L546,248 L566,236 L575,232 L579,228 L588,223 L608,203 L616,190 L622,176 L622,170 L624,164 L624,148 L623,147 L621,131 L616,116 L614,114 L613,109 L611,107 L609,101 L607,99 L602,89 L598,85 L593,77 L588,71 L577,61 L570,57 L566,53 L559,50 L555,47 L553,47 L541,41 L532,39 L529,37 L520,36 L516,34 L508,33 L507,32 L497,32 L496,31 L488,31 L487,30 L476,30 L475,29Z"/><path class="substar" fill="#FE7626" d="M302,483 L302,486 L304,490 L304,495 L306,499 L306,502 L308,505 L308,510 L316,534 L315,535 L311,535 L305,537 L297,537 L285,541 L278,541 L267,545 L262,545 L256,548 L259,548 L273,553 L282,554 L289,557 L298,558 L306,561 L312,561 L316,563 L308,582 L308,585 L305,590 L304,596 L301,601 L300,608 L308,603 L310,603 L314,599 L322,595 L326,591 L342,580 L346,585 L347,589 L358,606 L358,608 L371,628 L371,630 L375,636 L378,638 L378,609 L377,608 L377,596 L376,595 L376,586 L375,585 L374,575 L377,573 L380,573 L407,564 L412,561 L415,561 L418,558 L417,556 L414,554 L412,554 L407,550 L403,549 L397,545 L391,543 L389,541 L384,540 L380,537 L377,537 L373,535 L374,531 L377,526 L379,518 L381,515 L383,506 L387,497 L388,491 L390,488 L394,471 L390,473 L383,480 L376,485 L346,513 L335,503 L328,499 L321,493 L313,489 L308,485Z"/></symbol>
+
+  </svg>
+<header class="nav stuck" id="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Adélia Modesto, página inicial"><svg class="bsub" aria-hidden="true"><use href="#sub"/></svg><span class="bname"><b>Adélia</b> <span class="lt">Modesto</span></span></a>
+    <nav class="links" id="links" style="display:flex;position:static;border:0;box-shadow:none;background:none;padding:0;flex-direction:row" aria-label="Principal">
+      <a href="../index.html#portfolio">Portfólio</a><a href="../index.html#servicos">Serviços</a>
+      <a class="cta" href="https://wa.me/5521991833636?text=Oi%2C%20Ad%C3%A9lia%2C%20vi%20os%20cases%20de%20marketplace%20no%20seu%20site%20e%20quero%20conversar%20sobre%20a%20gest%C3%A3o%20da%20minha%20loja." target="_blank" rel="noopener">Orçamento</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="lp-hero">
+  <svg class="deco" style="right:4%;top:120px;width:clamp(70px,12vw,160px);color:var(--pumpkin);animation:spin 28s linear infinite" aria-hidden="true"><use href="#ast"/></svg>
+  <div class="wrap">
+    <span class="kicker rv"><span class="ar a1" style="padding:.1rem .6rem;border-radius:999px">Portfólio</span> Gestão de marketplace na prática</span>
+    <h1 class="rv">O que eu faço numa operação, <em>com a tela para provar.</em></h1>
+    <p class="lead rv">Estes são os cases da operação que conduzo hoje para uma distribuidora de ferramentas e ferragens: duas contas no Mercado Livre, Shopee, loja própria, ERP e hub de integração. Cada um mostra o problema, o que eu fiz, a decisão e as telas reais, sem nome da loja, de compradores nem faturamento.</p>
+    <div class="actions rv">
+      <a class="btn alt" href="https://wa.me/5521991833636?text=Oi%2C%20Ad%C3%A9lia%2C%20vi%20os%20cases%20de%20marketplace%20no%20seu%20site%20e%20quero%20conversar%20sobre%20a%20gest%C3%A3o%20da%20minha%20loja." target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+      <a class="btn ghost" href="../index.html#portfolio">Voltar ao portfólio</a>
+    </div>
+    <div class="cx-nums rv">
+      <div><b>MercadoLíder Gold</b><span>em sete semanas, com reclamações de 0,66% para 0,35%</span></div>
+      <div><b>+244%</b><span>em vendas na Shopee no primeiro mês de gestão, com envio dentro da meta</span></div>
+      <div><b>287</b><span>demandas concluídas em cinco semanas, cada uma com prazo e evidência</span></div>
+      <div><b>86 de 100</b><span>de nota de qualidade nos anúncios da curva A que revisei</span></div>
+    </div>
+    <nav class="cx-jump rv" aria-label="Grupos de cases"><a href="#conta-e-vendas">Conta e vendas</a><a href="#margem-e-preco">Margem e preço</a><a href="#cadastro-e-estoque">Cadastro, estoque e fiscal</a><a href="#rotina">Rotina e entregas</a></nav>
+  </div>
+</div>
+<section class="cx-group" id="conta-e-vendas"><div class="wrap"><h2 class="rv">Conta saudável, <em>vendendo mais</em></h2><p class="gl rv">Reputação, métricas dos marketplaces, qualidade dos anúncios e pedidos andando sem travar.</p><article class="cx rv" id="reputacao">
+  <div>
+    <span class="tag-n">Mercado Livre · reputação</span>
+    <h3>De MercadoLíder para MercadoLíder Gold em sete semanas</h3>
+    <div class="kpi"><span><b>Gold</b>reputação em 23/12</span><span><b>0,66% → 0,35%</b>reclamações</span><span><b>37 → 16</b>anúncios inativos por política</span></div>
+    <h4>Problema</h4><p>Uma das contas estava em MercadoLíder, sem o nível Gold, com 37 anúncios inativos por política e reclamações perto de 0,7%.</p>
+    <h4>O que eu fiz</h4><ul><li>Criei um registro semanal por conta: reputação, reclamações, envios, entregas e anúncios inativos</li><li>Mantive o pós-venda em dia, com devoluções e reclamações respondidas no prazo</li><li>Corrigi os anúncios inativos por política: de 37 para 16 em três semanas</li><li>Acompanhei vendas atrasadas e notas pendentes para não pesar no prazo de envio</li></ul>
+    <p class="dec"><b>Decisão:</b> Atacar primeiro o que o Mercado Livre mede, uma métrica de cada vez, começando por reclamações e anúncios inativos.</p>
+    <div class="tools"><span>Mercado Livre</span><span>Google Sheets</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Reputação em 23/12/2026: MercadoLíder Gold, com todas as variáveis dentro do limite."><img src="img/reputacao-tela.jpg" alt="Reputação em 23/12/2026: MercadoLíder Gold, com todas as variáveis dentro do limite." loading="lazy"></button><figcaption>Reputação em 23/12/2026: MercadoLíder Gold, com todas as variáveis dentro do limite.</figcaption></figure><figure><button type="button" data-cap="Registro semanal da conta, de 03/11 a 23/12."><img src="img/reputacao-registro.jpg" alt="Registro semanal da conta, de 03/11 a 23/12." loading="lazy"></button><figcaption>Registro semanal da conta, de 03/11 a 23/12.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="shopee">
+  <div>
+    <span class="tag-n">Shopee · vendas e métricas</span>
+    <h3>Shopee no primeiro mês de gestão: vendas +244% e pedidos +206%</h3>
+    <div class="kpi"><span><b>+244%</b>vendas em novembro sobre outubro</span><span><b>486</b>pedidos no mês</span><span><b>0,41%</b>envio atrasado (meta abaixo de 5%)</span></div>
+    <h4>Problema</h4><p>A loja da Shopee não tinha acompanhamento: campanhas soltas e ninguém olhando as métricas que geram ponto de penalidade.</p>
+    <h4>O que eu fiz</h4><ul><li>Mapeei as métricas que geram penalidade e a meta de cada uma</li><li>Organizei as campanhas de desconto da loja, com período definido</li><li>Entendi a mudança de coleta e de etiquetas e listei as demandas da conta</li><li>Acompanho não cumprimento, envio atrasado e tempo de preparo</li></ul>
+    <p class="dec"><b>Decisão:</b> Crescer sem perder a saúde da conta: a cada campanha, conferir se envio e preparo continuam dentro da meta.</p>
+    <div class="tools"><span>Shopee</span><span>Magis5</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Novembro contra outubro: vendas +244%, pedidos +206%. Valores em reais ocultos."><img src="img/shopee-crescimento.jpg" alt="Novembro contra outubro: vendas +244%, pedidos +206%. Valores em reais ocultos." loading="lazy"></button><figcaption>Novembro contra outubro: vendas +244%, pedidos +206%. Valores em reais ocultos.</figcaption></figure><figure><button type="button" data-cap="Não cumprimento 0,81%, envio atrasado 0,41% e preparo de 0,86 dia, todos dentro da meta."><img src="img/shopee-metricas.jpg" alt="Não cumprimento 0,81%, envio atrasado 0,41% e preparo de 0,86 dia, todos dentro da meta." loading="lazy"></button><figcaption>Não cumprimento 0,81%, envio atrasado 0,41% e preparo de 0,86 dia, todos dentro da meta.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="curva-a">
+  <div>
+    <span class="tag-n">Mercado Livre · anúncios</span>
+    <h3>Anúncios que mais vendem revisados: ficha, categoria, descrição e fotos</h3>
+    <div class="kpi"><span><b>86 de 100</b>nota média dos anúncios trabalhados</span><span><b>+21 pontos</b>acima dos demais da conta</span><span><b>6 → 53</b>unidades de um selante, 13 dias antes e depois das fotos novas</span></div>
+    <h4>Problema</h4><p>Os anúncios da curva A tinham ficha técnica incompleta ou errada, alguns estavam na categoria errada e as descrições tinham acentos quebrados. Isso tira exposição na busca e gera pergunta e devolução.</p>
+    <h4>O que eu fiz</h4><ul><li>Listei o que faltava em cada anúncio da curva A das duas contas</li><li>Completei as fichas com dados do fabricante e do cadastro do ERP</li><li>Movi os kits para a categoria certa, reescrevi as descrições e incluí fotos de aplicação e embalagem</li><li>Registrei antes, depois e como reverter cada mudança</li></ul>
+    <p class="dec"><b>Decisão:</b> Corrigir primeiro os anúncios que mais vendem, porque é ali que a exposição na busca vira venda.</p>
+    <div class="tools"><span>Mercado Livre</span><span>ERP Bling</span><span>Google Sheets</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Nota de qualidade do Mercado Livre: linha trabalhada contra os demais anúncios da mesma lista, em 23/12."><img src="img/curva-a-notas.jpg" alt="Nota de qualidade do Mercado Livre: linha trabalhada contra os demais anúncios da mesma lista, em 23/12." loading="lazy"></button><figcaption>Nota de qualidade do Mercado Livre: linha trabalhada contra os demais anúncios da mesma lista, em 23/12.</figcaption></figure><figure><button type="button" data-cap="O que estava errado em cada anúncio e o que foi corrigido."><img src="img/curva-a-correcoes.jpg" alt="O que estava errado em cada anúncio e o que foi corrigido." loading="lazy"></button><figcaption>O que estava errado em cada anúncio e o que foi corrigido.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="multicanal">
+  <div>
+    <span class="tag-n">Operação · pedidos</span>
+    <h3>Lojas de dois marketplaces numa única esteira de pedidos</h3>
+    <div class="kpi"><span><b>1.633</b>pedidos no mês</span><span><b>0</b>pendentes de preparação, preço ou endereço</span><span><b>R$ 158</b>ticket médio</span></div>
+    <h4>Problema</h4><p>Com várias lojas em dois marketplaces, um pedido travado em uma etapa passava despercebido até virar atraso.</p>
+    <h4>O que eu fiz</h4><ul><li>Uso o painel do hub para ver todas as lojas na mesma esteira, da entrada à entrega</li><li>Trato primeiro as exceções: pendentes de importação, sem estoque e cancelamentos</li><li>Acompanho estoque baixo, preços pendentes e infrações nos canais</li></ul>
+    <p class="dec"><b>Decisão:</b> Olhar a esteira por etapa, não por loja, para achar o gargalo antes do atraso.</p>
+    <div class="tools"><span>Magis5</span><span>Mercado Livre</span><span>Shopee</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Pulso do mês: pedidos e fluxo de preparação, preço e logística zerado. Faturamento oculto."><img src="img/multicanal-pulso.jpg" alt="Pulso do mês: pedidos e fluxo de preparação, preço e logística zerado. Faturamento oculto." loading="lazy"></button><figcaption>Pulso do mês: pedidos e fluxo de preparação, preço e logística zerado. Faturamento oculto.</figcaption></figure><figure><button type="button" data-cap="Esteira por marketplace e por etapa, com as exceções separadas."><img src="img/multicanal-esteira.jpg" alt="Esteira por marketplace e por etapa, com as exceções separadas." loading="lazy"></button><figcaption>Esteira por marketplace e por etapa, com as exceções separadas.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article></div></section>
+<section class="cx-group" id="margem-e-preco"><div class="wrap"><h2 class="rv">Margem que <em>fecha a conta</em></h2><p class="gl rv">Margem medida venda a venda, preço mínimo por anúncio e dados conferidos entre os sistemas.</p><article class="cx rv" id="margem">
+  <div>
+    <span class="tag-n">Margem · causa raiz</span>
+    <h3>Margem real remedida item a item: 5 de 7 produtos passaram dos 10%</h3>
+    <div class="kpi"><span><b>5 de 7</b>itens acima da margem mínima</span><span><b>−8,4% → 12,9%</b>pistões</span><span><b>12,35%</b>margem do mês depois dos Ads</span></div>
+    <h4>Problema</h4><p>O faturamento crescia, mas parte dos produtos vendia com margem negativa sem ninguém perceber: custo cadastrado errado, frete maior que o preço e Ads consumindo o lucro.</p>
+    <h4>O que eu fiz</h4><ul><li>Cruzei a margem por venda com o custo oficial do ERP, nas duas contas</li><li>Achei a causa de cada item abaixo de 10%: um kit de 2 estava com custo de 1 unidade, uma manta avulsa tinha frete maior que o preço</li><li>Corrigi o dado antes de mexer em preço e propus kits onde o frete pesava</li><li>Medi de novo com as vendas de 23/11 a 22/12, antes e depois das correções</li></ul>
+    <p class="dec"><b>Decisão:</b> Corrigir o dado antes de mexer no preço e medir de novo depois. Sem a segunda medição, não dá para saber se funcionou.</p>
+    <div class="tools"><span>Letzee</span><span>ERP Bling</span><span>Google Sheets</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Margem de contribuição de cada item, antes e depois de 06/12."><img src="img/margem-antes-depois.jpg" alt="Margem de contribuição de cada item, antes e depois de 06/12." loading="lazy"></button><figcaption>Margem de contribuição de cada item, antes e depois de 06/12.</figcaption></figure><figure><button type="button" data-cap="Resultado de 30 dias: margem de 15,4% e de 12,35% depois dos Ads. Valores em reais ocultos."><img src="img/margem-painel.jpg" alt="Resultado de 30 dias: margem de 15,4% e de 12,35% depois dos Ads. Valores em reais ocultos." loading="lazy"></button><figcaption>Resultado de 30 dias: margem de 15,4% e de 12,35% depois dos Ads. Valores em reais ocultos.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="precificacao">
+  <div>
+    <span class="tag-n">Preço · Ads</span>
+    <h3>Preço mínimo e preço-alvo calculados por anúncio</h3>
+    <div class="kpi"><span><b>17</b>anúncios analisados</span><span><b>9</b>críticos com preço mínimo definido</span><span><b>−9,5% → 13,8%</b>margem de um kit depois do reajuste aprovado</span></div>
+    <h4>Problema</h4><p>Preço, promoção e Ads eram decididos olhando o faturamento. Não havia preço mínimo por anúncio, e campanhas podiam ser aceitas no prejuízo.</p>
+    <h4>O que eu fiz</h4><ul><li>Montei a planilha que calcula a margem depois de comissão, imposto, custo e Ads</li><li>Defini margem mínima de 10% e alvo de 15%, com preço mínimo e preço-alvo por anúncio</li><li>Calculei o ROAS objetivo de cada anúncio para orientar o investimento</li><li>Antes de entrar numa campanha, comparo o valor líquido do Mercado Livre com o preço mínimo</li></ul>
+    <p class="dec"><b>Decisão:</b> Nunca baixar o preço do campeão de vendas e só subir preço com aprovação do cliente.</p>
+    <div class="tools"><span>Google Sheets</span><span>Letzee</span><span>Mercado Livre</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Planilha de precificação: situação, preço mínimo, preço-alvo e ação por anúncio."><img src="img/precificacao-planilha.jpg" alt="Planilha de precificação: situação, preço mínimo, preço-alvo e ação por anúncio." loading="lazy"></button><figcaption>Planilha de precificação: situação, preço mínimo, preço-alvo e ação por anúncio.</figcaption></figure><figure><button type="button" data-cap="Central de promoções: desconto, preço final e valor líquido de cada anúncio."><img src="img/precificacao-promocoes.jpg" alt="Central de promoções: desconto, preço final e valor líquido de cada anúncio." loading="lazy"></button><figcaption>Central de promoções: desconto, preço final e valor líquido de cada anúncio.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="analise-sql">
+  <div>
+    <span class="tag-n">Dados · SQL</span>
+    <h3>Análise de vendas em SQL: 33 de 171 produtos fazem 80% do faturamento</h3>
+    <div class="kpi"><span><b>1.305</b>vendas de 30 dias analisadas</span><span><b>33 de 171</b>produtos na classe A</span><span><b>22% x 5%</b>peso do frete: até R$ 30 x acima de R$ 200</span></div>
+    <h4>Problema</h4><p>Mix, kit e preço eram decididos produto a produto, sem ver onde estava o faturamento e onde a margem escapava.</p>
+    <h4>O que eu fiz</h4><ul><li>Montei uma base com as vendas de 30 dias das duas contas, sem dados de compradores</li><li>Escrevi as consultas: margem por conta, curva ABC, composição do preço por faixa e produtos no prejuízo</li><li>Transformei o resultado em painel com gráficos</li><li>Usei a análise para justificar kits: abaixo de R$ 30, frete e tarifa levam 45% do preço</li></ul>
+    <p class="dec"><b>Decisão:</b> Tratar o produto barato pelo kit, não pelo preço: subir o ticket dilui frete e tarifa.</p>
+    <div class="tools"><span>SQL</span><span>Python</span><span>Letzee</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Curva ABC em percentual do faturamento."><img src="img/sql-curva-abc.jpg" alt="Curva ABC em percentual do faturamento." loading="lazy"></button><figcaption>Curva ABC em percentual do faturamento.</figcaption></figure><figure><button type="button" data-cap="Para onde vai cada real vendido, por faixa de preço."><img src="img/sql-composicao-preco.jpg" alt="Para onde vai cada real vendido, por faixa de preço." loading="lazy"></button><figcaption>Para onde vai cada real vendido, por faixa de preço.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="integracao">
+  <div>
+    <span class="tag-n">ERP · qualidade de dados</span>
+    <h3>Custo divergente entre ERP e hub: 8 de 24 produtos acima de 10%</h3>
+    <div class="kpi"><span><b>8 de 24</b>custos divergentes</span><span><b>+114,7%</b>maior divergência</span><span><b>7</b>regras de qualidade no script</span></div>
+    <h4>Problema</h4><p>A margem mostrada no hub dependia do custo que vinha do ERP. Quando os dois não batiam, o preço era decidido em cima de um número errado.</p>
+    <h4>O que eu fiz</h4><ul><li>Cruzei o custo do ERP com o custo usado pelo hub em cada venda, produto a produto</li><li>Achei 8 produtos com diferença acima de 10%; um aparecia no prejuízo com mais que o dobro do custo real</li><li>Defini regras de qualidade do cadastro: peso, medidas, NCM, CEST e custo</li><li>Escrevi um script em Python que lê a API do ERP, só em consulta, e lista quem quebra cada regra</li></ul>
+    <p class="dec"><b>Decisão:</b> Corrigir na origem, no ERP, e deixar o hub herdar o dado, em vez de ajustar à mão em cada sistema.</p>
+    <div class="tools"><span>ERP Bling (API)</span><span>Letzee</span><span>Python</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Custo no ERP x custo no hub, com o efeito na margem."><img src="img/integracao-custos.jpg" alt="Custo no ERP x custo no hub, com o efeito na margem." loading="lazy"></button><figcaption>Custo no ERP x custo no hub, com o efeito na margem.</figcaption></figure><figure><button type="button" data-cap="Trecho do script de auditoria pela API, só leitura."><img src="img/integracao-script.jpg" alt="Trecho do script de auditoria pela API, só leitura." loading="lazy"></button><figcaption>Trecho do script de auditoria pela API, só leitura.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article></div></section>
+<section class="cx-group" id="cadastro-e-estoque"><div class="wrap"><h2 class="rv">Cadastro e estoque <em>sem surpresa</em></h2><p class="gl rv">Estoque igual em todos os canais, cadastro fiscal que não trava a nota e loja própria organizada.</p><article class="cx rv" id="estoque-kits">
+  <div>
+    <span class="tag-n">Estoque · integração</span>
+    <h3>Estoque e kits sincronizados entre ERP, hub e marketplaces</h3>
+    <div class="kpi"><span><b>0 → 218</b>pares de um item que aparecia zerado em 5 anúncios</span><span><b>5</b>divergências corrigidas</span><span><b>Kits</b>montados como composição do item</span></div>
+    <h4>Problema</h4><p>ERP, hub e marketplaces mostravam estoques diferentes. Um item com 218 pares no ERP aparecia zerado em 5 anúncios, e kits eram vendidos sem vínculo.</p>
+    <h4>O que eu fiz</h4><ul><li>Cruzei o estoque do ERP com o do hub e o dos anúncios e listei cada divergência</li><li>Corrigi vínculos e sincronização no hub, sem alterar o ERP, que é a fonte do estoque</li><li>Montei os kits como composição do item unitário, só com itens em estoque</li><li>Inativei, sem excluir, os anúncios de item descontinuado</li></ul>
+    <p class="dec"><b>Decisão:</b> Manter o ERP como fonte única do estoque e o hub como a única ponte com os canais.</p>
+    <div class="tools"><span>Magis5</span><span>ERP Bling</span><span>Mercado Livre</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Cada divergência encontrada e a correção feita."><img src="img/estoque-divergencias.jpg" alt="Cada divergência encontrada e a correção feita." loading="lazy"></button><figcaption>Cada divergência encontrada e a correção feita.</figcaption></figure><figure><button type="button" data-cap="Kits montados como composição do item unitário."><img src="img/estoque-kits.jpg" alt="Kits montados como composição do item unitário." loading="lazy"></button><figcaption>Kits montados como composição do item unitário.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="fiscal">
+  <div>
+    <span class="tag-n">Fiscal · cadastro</span>
+    <h3>Auditoria fiscal dos 50 mais vendidos: 14 cadastros que travariam nota ou frete</h3>
+    <div class="kpi"><span><b>50</b>produtos auditados</span><span><b>14</b>travariam nota ou frete</span><span><b>26</b>para o cliente conferir</span></div>
+    <h4>Problema</h4><p>Notas e etiquetas travavam por cadastro incompleto, e não se sabia quais produtos de maior giro estavam expostos.</p>
+    <h4>O que eu fiz</h4><ul><li>Ordenei os 50 mais vendidos em 30 dias, somando as contas</li><li>Li no ERP, sem alterar nada, custo, peso, medidas, NCM, CEST e origem</li><li>Classifiquei cada cadastro em Trava, Conferir ou Ok e entreguei a lista pronta</li></ul>
+    <p class="dec"><b>Decisão:</b> Começar pelos produtos de maior giro: é onde um erro de cadastro trava mais vendas.</p>
+    <div class="tools"><span>ERP Bling</span><span>Magis5</span><span>Google Sheets</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Amostra da planilha de auditoria e o resultado dos 50."><img src="img/fiscal-auditoria.jpg" alt="Amostra da planilha de auditoria e o resultado dos 50." loading="lazy"></button><figcaption>Amostra da planilha de auditoria e o resultado dos 50.</figcaption></figure><figure><button type="button" data-cap="Cadastro fiscal no ERP: origem, NCM, CEST e enquadramento."><img src="img/fiscal-cadastro.jpg" alt="Cadastro fiscal no ERP: origem, NCM, CEST e enquadramento." loading="lazy"></button><figcaption>Cadastro fiscal no ERP: origem, NCM, CEST e enquadramento.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="processo">
+  <div>
+    <span class="tag-n">Processo · dados</span>
+    <h3>Pedido, nota e expedição mapeados, com dicionário de dados</h3>
+    <div class="kpi"><span><b>6</b>etapas do pedido ao despacho</span><span><b>8</b>campos com regra de validação</span><span><b>6</b>pontos de bloqueio mapeados</span></div>
+    <h4>Problema</h4><p>Vendas atrasavam por nota pendente ou etiqueta que não saía, e cada caso era tratado como exceção, sem ver o fluxo inteiro.</p>
+    <h4>O que eu fiz</h4><ul><li>Mapeei o caminho do pedido do marketplace ao despacho, passando pelo hub e pelo ERP</li><li>Marquei em cada etapa o que faz o pedido travar e quem resolve</li><li>Montei o dicionário de dados dos campos críticos do cadastro</li><li>Acompanho os pontos de bloqueio, como venda sem nota no dia do envio</li></ul>
+    <p class="dec"><b>Decisão:</b> Atacar a causa no cadastro e no fluxo, não o pedido atrasado um por um.</p>
+    <div class="tools"><span>ERP Bling</span><span>Magis5</span><span>Mercado Livre</span><span>Shopee</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Fluxo do pedido com os pontos de bloqueio de cada etapa."><img src="img/processo-fluxo.jpg" alt="Fluxo do pedido com os pontos de bloqueio de cada etapa." loading="lazy"></button><figcaption>Fluxo do pedido com os pontos de bloqueio de cada etapa.</figcaption></figure><figure><button type="button" data-cap="Campos críticos do cadastro, regra de validação e impacto."><img src="img/processo-dicionario.jpg" alt="Campos críticos do cadastro, regra de validação e impacto." loading="lazy"></button><figcaption>Campos críticos do cadastro, regra de validação e impacto.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article><article class="cx rv" id="loja-propria">
+  <div>
+    <span class="tag-n">Loja própria · Nuvemshop</span>
+    <h3>Loja própria organizada para vender químicos: categoria única e guia de uso</h3>
+    <div class="kpi"><span><b>1</b>categoria com todos os chumbadores químicos</span><span><b>5 passos</b>de uso nas páginas das pistolas</span><span><b>0</b>mudanças de preço</span></div>
+    <h4>Problema</h4><p>No site próprio, os químicos estavam espalhados, com títulos fora de padrão e sem explicação de uso. O time não tinha um link único para mandar a quem pedia orçamento.</p>
+    <h4>O que eu fiz</h4><ul><li>Padronizei os títulos e juntei chumbadores e acessórios numa só categoria</li><li>Escrevi o passo a passo de uso nas páginas das pistolas aplicadoras</li><li>Criei o banner da campanha levando direto para a categoria</li></ul>
+    <p class="dec"><b>Decisão:</b> Dar ao time um link pronto para enviar ao cliente e reduzir a dúvida antes da compra.</p>
+    <div class="tools"><span>Nuvemshop</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Passo a passo de uso na página da pistola aplicadora."><img src="img/site-guia-de-uso.jpg" alt="Passo a passo de uso na página da pistola aplicadora." loading="lazy"></button><figcaption>Passo a passo de uso na página da pistola aplicadora.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article></div></section>
+<section class="cx-group" id="rotina"><div class="wrap"><h2 class="rv">Rotina com <em>dono e prazo</em></h2><p class="gl rv">Como as demandas da operação são registradas, feitas e comprovadas.</p><article class="cx rv" id="demandas">
+  <div>
+    <span class="tag-n">Gestão · rotina</span>
+    <h3>287 demandas concluídas em cinco semanas, cada uma com prazo e evidência</h3>
+    <div class="kpi"><span><b>459</b>demandas registradas</span><span><b>287</b>concluídas de 17/11 a 22/12</span><span><b>1</b>mensagem diária ao time</span></div>
+    <h4>Problema</h4><p>Os pedidos chegavam por WhatsApp, e-mail e reunião, sem dono, prazo nem registro. Ninguém sabia o que estava pendente.</p>
+    <h4>O que eu fiz</h4><ul><li>Criei a planilha central: conta, área, solicitante, prioridade, prazo, status e evidência</li><li>Escrevi as regras da operação: o que executo direto e o que vai para aprovação</li><li>Organizei a execução por sistema, para não perder tempo trocando de tela</li><li>Juntei as pendências do time numa única mensagem por dia</li></ul>
+    <p class="dec"><b>Decisão:</b> Toda demanda vira uma linha antes de ser feita.</p>
+    <div class="tools"><span>Google Sheets</span><span>Mercado Livre</span><span>Shopee</span><span>Nuvemshop</span><span>Magis5</span><span>ERP Bling</span></div>
+  </div>
+  <div class="shots"><figure><button type="button" data-cap="Números da planilha e amostra de linhas concluídas."><img src="img/demandas-planilha.jpg" alt="Números da planilha e amostra de linhas concluídas." loading="lazy"></button><figcaption>Números da planilha e amostra de linhas concluídas.</figcaption></figure><p class="note">Telas reais de novembro e dezembro de 2026. Nome da loja, compradores, códigos e faturamento ocultos.</p></div>
+</article></div></section>
+
+<section class="lp-sec"><div class="wrap">
+  <div class="cx-how rv">
+    <h2>Como isso vira <em>gestão mensal</em> na sua loja</h2>
+    <ul>
+      <li>Revisão dos anúncios: ficha técnica, categoria, título, descrição e fotos</li>
+      <li>Preço mínimo e preço-alvo por anúncio, com a margem depois das taxas e do frete</li>
+      <li>Reputação, perguntas, pós-venda e métricas de envio acompanhadas toda semana</li>
+      <li>Estoque, kits e integração entre ERP, hub e marketplaces conferidos</li>
+      <li>Cadastro fiscal dos mais vendidos para a nota e a etiqueta não travarem</li>
+      <li>Planilha de demandas com prazo e evidência, e relatório no ritmo combinado</li>
+    </ul>
+    <p>Nada de preço, campanha ou exclusão muda sem a sua aprovação. Cada mudança fica registrada com antes, depois e como reverter.</p>
+  </div>
+</div></section>
+<div class="lp-final">
+  <h2>Quer isso na <em>sua loja?</em></h2>
+  <p>Conte em poucas linhas como está a sua operação. Respondo pelo WhatsApp com os próximos passos, prazo e valor.</p>
+  <a class="btn" href="https://wa.me/5521991833636?text=Oi%2C%20Ad%C3%A9lia%2C%20vi%20os%20cases%20de%20marketplace%20no%20seu%20site%20e%20quero%20conversar%20sobre%20a%20gest%C3%A3o%20da%20minha%20loja." target="_blank" rel="noopener">Chamar no WhatsApp →</a>
+</div>
+</main>
+<dialog class="lb" id="lb"><button type="button" id="lbx" aria-label="Fechar">✕</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+<footer>
+  <div class="wrap"><div class="fsig"><svg class="bsub" aria-hidden="true"><use href="#sub"/></svg><span class="bname"><b>Adélia</b> <span class="lt">Modesto</span></span></div>© <span id="y">2026</span> Adélia Modesto · adeliamodesto.com.br<div class="foot2"><a href="../index.html">Página inicial</a><a href="../privacidade/index.html">Política de privacidade</a></div></div>
+</footer>
+<script>
+(function(){var els=document.querySelectorAll('.rv');document.getElementById('y').textContent=new Date().getFullYear();
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e,i){e.style.transitionDelay=(i%4)*60+'ms';io.observe(e)});})();
+</script>
+<script src="../assets/track.js" data-root="../"></script>
+<script>
+{const d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');
+document.querySelectorAll('.cx figure button').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');i.src=im.src;i.alt=im.alt;c.textContent=b.dataset.cap;if(d.showModal)d.showModal()}));
+document.getElementById('lbx').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});}
+</script>
+</body>
+</html>
